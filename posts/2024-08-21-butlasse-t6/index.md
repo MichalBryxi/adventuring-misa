@@ -1,5 +1,5 @@
 ---
-title: "T6: Bütlasse NW ridge"
+title: "T6 Bütlasse NW ridge"
 date: 2024-08-21T12:00:00+02:00
 tags:
   - fun/type-1

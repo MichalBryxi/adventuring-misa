@@ -1,5 +1,5 @@
 ---
-title: "T6: Niesen - Fromberghore"
+title: "T6 Niesen - Fromberghore"
 date: 2025-06-01T12:00:00+02:00
 tags:
   - t-grade/t6

@@ -1,5 +1,5 @@
 ---
-title: "T6: Tierlaufhorn"
+title: "T6 Tierlaufhorn"
 date: 2026-07-22T12:00:00+02:00
 tags:
   - t-grade/t6
