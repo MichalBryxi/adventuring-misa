@@ -4,6 +4,8 @@ published: false
 date: 2026-07-13T12:00:00+02:00
 tags:
   - t-grade/t6
+  - country/switzerland
+  - canton/bern
 facts:
   grade: "T6"
   # TODO: rating (1-5)

@@ -3,6 +3,7 @@ title: Hardergrat ridge
 date: 2022-07-02T07:54:32+02:00
 tags:
   - country/switzerland
+  - canton/bern
   - hiking
 facts:
   rating: 5

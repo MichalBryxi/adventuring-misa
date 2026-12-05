@@ -4,6 +4,8 @@ date: 2026-06-29T12:00:00+02:00
 tags:
   - fun/type-2
   - t-grade/t6
+  - country/switzerland
+  - canton/bern
 facts:
   grade: "T6"
   rating: 1

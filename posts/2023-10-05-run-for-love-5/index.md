@@ -4,6 +4,7 @@ date: 2023-09-17T07:27:49+02:00
 tags:
   - running
   - race
+  - country/sweden
 facts:
   location: "Swedish High Coast"
   distance: 225

@@ -2,7 +2,9 @@
 title: "T6- Leissigrat"
 date: 2026-06-24T12:00:00+02:00
 tags:
-  - t-grade/t6
+  - t-grade/t6-
+  - country/switzerland
+  - canton/bern
 facts:
   grade: "T6-"
   rating: 4
