@@ -26,6 +26,4 @@ facts:
 
 ## The story
 
-On 1 August 2026 I went up from Schwanden above Sigriswil, through the **Schafloch**, over the **Spitzi Flue** and down the **Bärenpfad** to Merligen. It's graded **T6-**.
-
 <!-- TODO: the story, and who came along -->

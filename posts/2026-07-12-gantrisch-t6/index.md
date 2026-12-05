@@ -35,6 +35,6 @@ facts:
 
 ## The story
 
-On 12 July 2026 I went up from Weissenburg, over the Morgetepass to the **Gantrisch** and down over the Leiterepass, and ran all the way back down to Weissenburg instead of taking the bus.
+I ran all the way back down to Weissenburg instead of taking the bus.
 
 <!-- TODO: the story -->

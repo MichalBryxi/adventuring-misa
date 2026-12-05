@@ -26,6 +26,6 @@ facts:
 
 ## The story
 
-On 19 August 2026 I went up from Jaun over the **Euschelsflue** and the **Chällihorn** to Schwarzsee. **Super solid rock**, and three Jesuses on the way. The descent was medium annoying.
+**Super solid rock**, and three Jesuses on the way. The descent was medium annoying.
 
 <!-- TODO: the story, and who came along -->

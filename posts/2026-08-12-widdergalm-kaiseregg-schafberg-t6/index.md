@@ -39,8 +39,6 @@ facts:
 
 ## The story
 
-On 12 August 2026 I went from Boltigen over the **Widdergalm**, the **Kaiseregg**, the **Schafberg** and the **Rotenchasten**, and back.
-
 So beautiful. So remote. The SAC says the T6 takes 7:30. Welp, if you really want to push the gas, then yeah, I can see that, but realistically: nope, no chance.
 
 <!-- TODO: the story, and who came along -->

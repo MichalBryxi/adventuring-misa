@@ -25,8 +25,6 @@ facts:
 
 ## The story
 
-On 13 July 2026 I went up from the Räterichsbodensee to the **Juchlistock**, all granite.
-
-Going up was **five stars**, so much fun and super cute. Going down: **never again**.
+All granite. Going up was **five stars**, so much fun and super cute. Going down: **never again**.
 
 <!-- TODO: the story, the way down, and who came along -->

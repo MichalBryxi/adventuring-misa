@@ -34,8 +34,6 @@ facts:
 
 ## The story
 
-On 11 August 2026 I went up from Frutigen over the **Mäggisserehore**, the **Schmelihore** and the **Honiese**.
-
 Super cute, and a super nice scramble. And **two nopes**: both likely doable, but a bit too much **loose rock** for the consequences. So I went around. Seemed like the thing to do.
 
 The descent was the same BS as from the Juchlistock for the first couple of kilometres. After that, quite nicely runnable. Once I got back to civilisation I could either wait 45 minutes for a bus or run another 4 km to more civilisation, so...
