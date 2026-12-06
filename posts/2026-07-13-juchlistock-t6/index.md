@@ -20,6 +20,7 @@ facts:
   duration: "7:26:17"
   movingTime: "6:32:53"
   links:
+    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/juchlistock-976/mountain-hiking/ueberschreitung-suedostgrat-suedwestgrat-1265/"
     "Strava": "https://www.strava.com/activities/19294568334"
 ---
 

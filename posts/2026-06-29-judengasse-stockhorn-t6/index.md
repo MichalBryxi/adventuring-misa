@@ -2,7 +2,7 @@
 title: "T6 Oberstocken - Judengasse - Stockhorn"
 date: 2026-06-29T12:00:00+02:00
 tags:
-  - fun/type-2
+  - fun/type-3
   - t-grade/t6
   - country/switzerland
   - canton/bern
@@ -30,7 +30,7 @@ facts:
 
 ## The story
 
-Up from Oberstocken through the **Judengasse** to the **Stockhorn**. The route is **hard to find**, mostly steep grass and loose rock, and slippery when wet. Definitely **type 2 fun**.
+Up from Oberstocken through the **Judengasse** to the **Stockhorn**. The route is **hard to find**, mostly steep grass and loose rock, and slippery when wet. Definitely **type 3 fun**.
 
 And the not-so-fun part: apparently quite a lot of people get **helicoptered out** of the Judengasse. Some call for help because they're stuck, some after a **fatal mistake**.
 

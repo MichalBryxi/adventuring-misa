@@ -29,6 +29,7 @@ facts:
   duration: "7:06:09"
   movingTime: "4:51:26"
   links:
+    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buendihore-honiese-258/mountain-hiking/ueberschreitung-maeggisserehore-schmelihore-honiese-1246/"
     "Strava": "https://www.strava.com/activities/19695705546"
 ---
 

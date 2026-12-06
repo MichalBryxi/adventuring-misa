@@ -21,6 +21,7 @@ facts:
   duration: "3:24:04"
   movingTime: "1:20:07"
   links:
+    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/euschelsflue-581/mountain-hiking/ueberschreitung-euschelsflue-chaellihorn-1983/"
     "Strava": "https://www.strava.com/activities/19808198450"
 ---
 

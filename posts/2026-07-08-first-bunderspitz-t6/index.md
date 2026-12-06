@@ -26,6 +26,7 @@ facts:
   duration: "5:33:12"
   movingTime: "2:25:11"
   links:
+    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/first-kandersteg-629/mountain-hiking/ueberschreitung-zum-bunderspitz-allmegrat-6251/"
     "Strava": "https://www.strava.com/activities/19229872709"
 ---
 

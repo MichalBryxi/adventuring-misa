@@ -29,6 +29,7 @@ facts:
   duration: "4:38:41"
   movingTime: "4:38:11"
   links:
+    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/morgenberghorn-1214/mountain-hiking/leissiggrat-6482/"
     "Strava": "https://www.strava.com/activities/19054127721"
 ---
 
