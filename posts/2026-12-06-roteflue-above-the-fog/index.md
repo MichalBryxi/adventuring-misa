@@ -6,7 +6,7 @@ tags:
   - country/switzerland
   - canton/bern
 facts:
-  # TODO: rating (1-5)
+  rating: 5
   points:
     - name: "Interlaken"
       altitude: 565
