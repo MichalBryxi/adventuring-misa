@@ -18,36 +18,6 @@ There are many winter passes in the **Jungfrau Region** for **winter 2026/27**, 
 - **Jungfraujoch Top Ticket**, the Jungfraujoch on top of a pass: [prices](https://www.jungfrau.ch/en-gb/jungfrau-ski-region/top-ticket-jungfraujoch/)
 - **Jungfrau Travel Pass**, 3-8 days of trains, lifts and boats: [prices](https://www.jungfrau.ch/en-gb/jungfrau-travel-pass/)
 
-## The residents' season ski pass (Saisonabo für Einheimische)
-
-If you live in the **Jungfrau Region**, there is a season ski pass for the whole **Jungfrau Ski Region** that costs about half of the AlpsPass. It's just not published anywhere online. It's valid in all three ski areas: **Grindelwald-First**, **Kleine Scheidegg-Männlichen** (Grindelwald-Wengen, up to the **Eigergletscher**) and **Mürren-Schilthorn**.
-
-| Age | Advance sale until 15.12.2026 | From 16.12.2026 |
-|---|---|---|
-| Adults (20+) | **CHF 570** | CHF 630 |
-| Youth (16-19) | **CHF 199** | CHF 259 |
-| Children (6-15) | **CHF 99** | CHF 159 |
-| Children under 6 | free | free |
-
-The prices are from the **printed Jungfraubahnen flyer** for 2025/26. I would assume they stay roughly the same for the upcoming years too.
-
-It also gets you the **First Flyer** and **First Glider**, the [Jungfraujoch Top Ticket](https://www.jungfrau.ch/en-gb/jungfrau-ski-region/top-ticket-jungfraujoch/) for CHF 63, and the heated **ski locker at Grindelwald Terminal** for CHF 199 instead of CHF 299 for the season ([Plattform J](https://www.plattformj.ch/artikel/247595/)).
-
-### Why is it so hard to find?
-
-The residents' price is **not on jungfrau.ch** and **not in the official [2026/27 ski pass price list](https://www.jungfraulodge.ch/resources/pdf/Skipasspreise-2026-2027-en.pdf)**. The [Männlichen season pass page](https://web.archive.org/web/20260308205008/https://www.maennlichen.ch/en/news/season-pass.html) that used to mention it now just redirects to the homepage. The jungfrau.ch AI assistant gave me the prices, and one question later **took them back** and told me not to rely on them.
-
-So a local who goes online and does the reasonable thing finds the [AlpsPass](https://www.alpspass.ski/en) at **CHF 949-1,249** as the only season pass, and pays **CHF 379-679 more** than they have to. To me it feels like the Jungfraubahnen, the one company running the lifts and trains here, are quietly hiding the better price from the people who live here, so that whoever doesn't already know pays more. It might be by design, it might be neglect. Either way, it doesn't feel fair.
-
-### How to get it
-
-You need the **Einheimischen-Ausweis**, the residents' card.
-
-1. **Go to your Gemeinde** (municipality office) and ask for the Einheimischen-Ausweis. Mine cost **CHF 10** the first time, and it has to be **renewed every year**, which is free: just a new signature. ([Grindelwald's version of the card](https://www.gemeinde-grindelwald.ch/wp-content/uploads/2021/01/Einheimischenausweis.pdf))
-2. **Take the card to a Jungfraubahnen ticket counter** and ask for the Saisonabo für Einheimische. The one most people use is in the **Hotel Metropole by the Höhematte in Interlaken**. **Interlaken Ost** should work too, or any staffed Jungfraubahnen station.
-
-Buy it before **15 December** for the lower price.
-
 ## What each pass gets you
 
 <!-- sort filter -->
@@ -80,5 +50,35 @@ To ski, you need a **ski pass**. A sledging, winter hiking or "Unlimited" pass w
 - **A few days of sledging and winter hiking**: the **Winter Hiking and Sledging Pass**, from CHF 61.
 
 To see which lifts and slopes are open today, check the [live slope data](https://www.jungfrau.ch/en-gb/live/slope-data).
+
+## The residents' season ski pass (Saisonabo für Einheimische)
+
+If you live in the **Jungfrau Region**, there is a season ski pass for the whole **Jungfrau Ski Region** that costs about half of the AlpsPass. It's just not published anywhere online. It's valid in all three ski areas: **Grindelwald-First**, **Kleine Scheidegg-Männlichen** (Grindelwald-Wengen, up to the **Eigergletscher**) and **Mürren-Schilthorn**.
+
+| Age | Advance sale until 15.12.2026 | From 16.12.2026 |
+|---|---|---|
+| Adults (20+) | **CHF 570** | CHF 630 |
+| Youth (16-19) | **CHF 199** | CHF 259 |
+| Children (6-15) | **CHF 99** | CHF 159 |
+| Children under 6 | free | free |
+
+The prices are from the **printed Jungfraubahnen flyer** for 2025/26. I would assume they stay roughly the same for the upcoming years too.
+
+It also gets you the **First Flyer** and **First Glider**, the [Jungfraujoch Top Ticket](https://www.jungfrau.ch/en-gb/jungfrau-ski-region/top-ticket-jungfraujoch/) for CHF 63, and the heated **ski locker at Grindelwald Terminal** for CHF 199 instead of CHF 299 for the season ([Plattform J](https://www.plattformj.ch/artikel/247595/)).
+
+### Why is it so hard to find?
+
+The residents' price is **not on jungfrau.ch** and **not in the official [2026/27 ski pass price list](https://www.jungfraulodge.ch/resources/pdf/Skipasspreise-2026-2027-en.pdf)**. The [Männlichen season pass page](https://web.archive.org/web/20260308205008/https://www.maennlichen.ch/en/news/season-pass.html) that used to mention it now just redirects to the homepage. The jungfrau.ch AI assistant gave me the prices, and one question later **took them back** and told me not to rely on them.
+
+So a local who goes online and does the reasonable thing finds the [AlpsPass](https://www.alpspass.ski/en) at **CHF 949-1,249** as the only season pass, and pays **CHF 379-679 more** than they have to. To me it feels like the Jungfraubahnen, the one company running the lifts and trains here, are quietly hiding the better price from the people who live here, so that whoever doesn't already know pays more. It might be by design, it might be neglect. Either way, it doesn't feel fair.
+
+### How to get it
+
+You need the **Einheimischen-Ausweis**, the residents' card.
+
+1. **Go to your Gemeinde** (municipality office) and ask for the Einheimischen-Ausweis. Mine cost **CHF 10** the first time, and it has to be **renewed every year**, which is free: just a new signature. ([Grindelwald's version of the card](https://www.gemeinde-grindelwald.ch/wp-content/uploads/2021/01/Einheimischenausweis.pdf))
+2. **Take the card to a Jungfraubahnen ticket counter** and ask for the Saisonabo für Einheimische. The one most people use is in the **Hotel Metropole by the Höhematte in Interlaken**. **Interlaken Ost** should work too, or any staffed Jungfraubahnen station.
+
+Buy it before **15 December** for the lower price.
 
 This is my best effort to put together information the Jungfraubahnen don't really give in an easy-to-understand way. I can't guarantee that everything here is correct, but if you have an official source showing there is a mistake, let me know and I'm more than happy to correct it.
