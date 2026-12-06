@@ -29,3 +29,6 @@ menu:
 
 language: en
 theme: alps
+
+# "Show the source" on posts: the Markdown next to the post it makes
+show-source: true
