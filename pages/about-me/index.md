@@ -8,11 +8,11 @@ Hi, I'm Míša. I'm Czech and grew up in Pilsen, then lived in Belfast, Edinburg
 
 ### 🏃 Trail running
 
-Races up to 100 km: Baroko 100, Matterhorn Ultraks Extreme, E51, Ben Nevis Ultra, the [Ring of Steall](../../posts/2019-09-21-salomon-ring-of-steall-skyrace/index.md), the [Thieves Road](../../posts/2019-08-24-thieves-road-race/index.md), the [Tromsø Skyrace](../../posts/2019-08-03-tromso-skyrace-tromsdalstinden/index.md), the Niesen Treppenlauf and the Vertical Kilometre du Mont Blanc. All the race reports are under [race](/?tags=race).
+Races up to 100 km: Baroko 100, Matterhorn Ultraks Extreme, E51, Ben Nevis Ultra, the [Ring of Steall](../../posts/2019-09-21-salomon-ring-of-steall-skyrace/index.md), the [Thieves Road](../../posts/2019-08-24-thieves-road-race-2019/index.md), the [Tromsø Skyrace](../../posts/2019-08-03-tromso-skyrace-tromsdalstinden/index.md), the Niesen Treppenlauf and the Vertical Kilometre du Mont Blanc. All the race reports are under [race](/?tags=race).
 
 ### 🥾 Hiking and scrambling
 
-From [Munros](/?tags=munro) in Scotland to [T6 routes](../../posts/2024-06-25-katzenwegli-t6/index.md) in the Bernese Oberland.
+From [Munros](/?tags=munro) in Scotland to [T6 routes](../../posts/2024-06-25-t6-von-stechelberg-uber-das-katzenwegli/index.md) in the Bernese Oberland.
 
 ### 🧗 Climbing
 
