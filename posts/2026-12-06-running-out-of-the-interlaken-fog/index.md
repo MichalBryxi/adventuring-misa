@@ -1,5 +1,5 @@
 ---
-title: "Trail run when Interlaken sits in fog"
+title: "Running out of the Interlaken fog"
 date: 2026-12-06T12:58:00+01:00
 tags:
   - running
