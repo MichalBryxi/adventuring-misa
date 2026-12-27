@@ -11,15 +11,23 @@ facts:
   distance: 69.7
   ascent: 1690
   duration: "10:06:42"
-  more:
-    "Price": "42£"
-    "Position": "17 of 41"
-    "Category position": "4 of 9"
-    "Loss on the winner": "2:23:58"
-    "Pace": "08:42 min/km"
   links:
     "Photo album": "https://photos.app.goo.gl/SYag7819YM22XT4JA"
     "Strava": "https://www.strava.com/activities/2648084820/overview"
+race:
+  date: 2019-08-24
+  location: "[UK - Scotland - Peebles](https://goo.gl/maps/PzCZTYbym2fDngAq8)"
+  distance: 69.7
+  ascent: 1690
+  time: "10:06:42"
+  type: "Ultra"
+  rating: 3
+  price: "GBP 42"
+  winner: "7:42:44"
+  position: 17
+  starters: 41
+  category-position: 4
+  category-starters: 9
 ---
 
 Report from my first proper ultra.

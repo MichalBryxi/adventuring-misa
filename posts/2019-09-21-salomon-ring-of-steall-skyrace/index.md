@@ -11,15 +11,24 @@ facts:
   distance: 28.5
   ascent: 2468
   duration: "6:34:24"
-  more:
-    "Price": "99£"
-    "Position": "302 of 690"
-    "Category position": "178 of 331"
-    "Loss on the winner": "3:14:47"
   links:
     "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
     "Strava": "https://www.strava.com/activities/2728138351/overview"
     "Relive": "https://www.relive.cc/view/vxOQAAYmX2O"
+race:
+  date: 2019-09-21
+  location: "[UK - Scotland - Kinlochleven](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
+  distance: 28.5
+  ascent: 2468
+  time: "6:34:24"
+  type: "Sky race"
+  rating: 5
+  price: "GBP 99"
+  winner: "3:14:47"
+  position: 302
+  starters: 690
+  category-position: 178
+  category-starters: 331
 ---
 
 An epic adventure in the Scottish Mamores.

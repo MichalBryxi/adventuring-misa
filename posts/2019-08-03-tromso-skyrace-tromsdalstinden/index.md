@@ -11,16 +11,24 @@ facts:
   distance: 32
   ascent: 1739
   duration: "5:27:46"
-  more:
-    "Price": "73£"
-    "Position": "281 of 422"
-    "Category position": "219 of 300"
-    "Loss on the winner": "2:29:44"
-    "Pace": "10:15 min/km"
   links:
     "Official website": "https://tromsoskyrace.com/"
     "Photo album": "https://photos.app.goo.gl/rm1gYDrNx9mRv2p39"
     "Strava": "https://www.strava.com/activities/2587033578"
+race:
+  date: 2019-08-03
+  location: "[Norway - Tromsø](https://goo.gl/maps/T6s1X6vdTHm5pBQt8)"
+  distance: 32
+  ascent: 1739
+  time: "5:27:46"
+  type: "Sky race"
+  rating: 5
+  price: "GBP 73"
+  winner: "2:58:02"
+  position: 281
+  starters: 422
+  category-position: 219
+  category-starters: 300
 ---
 
 Amazing views & heavy legs.

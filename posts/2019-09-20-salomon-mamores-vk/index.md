@@ -11,15 +11,24 @@ facts:
   distance: 4.98
   ascent: 1018
   duration: "1:17:31"
-  more:
-    "Price": "29£"
-    "Position": "17 of 41"
-    "Category position": "94 of 199"
-    "Loss on the winner": "0:32:48"
   links:
     "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
     "Strava": "https://www.strava.com/activities/2724984368/overview"
     "Relive": "https://www.relive.cc/view/vXvLYYApp1O"
+race:
+  date: 2019-09-20
+  location: "[UK - Scotland - Peebles](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
+  distance: 4.98
+  ascent: 1018
+  time: "1:17:31"
+  type: "Vertical"
+  rating: 4
+  price: "GBP 30"
+  winner: "0:44:43"
+  position: 94
+  starters: 199
+  category-position: 48
+  category-starters: 68
 ---
 
 A vertical kilometre is a very niche type of sport for a very special kind of people.
