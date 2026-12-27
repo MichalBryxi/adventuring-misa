@@ -28,7 +28,7 @@ Up to date resulting GPX can be downloaded from [MagicPass2GPX project GitHub / 
 
 ## Screenshot
 
-![Magic Pass places on a map](./01.jpg)
+![Magic Pass places on a map](./01.avif)
 
 ## Final notes
 
