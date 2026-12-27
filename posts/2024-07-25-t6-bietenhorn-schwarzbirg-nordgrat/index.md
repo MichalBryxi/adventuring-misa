@@ -1,12 +1,10 @@
 ---
 title: "T6 Bietenhorn - Schwarzbirg Nordgrat"
 date: 2024-07-25T12:00:00+02:00
-tags:
-  - fun/type-1
-  - t-grade/t6
-  - country/switzerland
-  - canton/bern
 facts:
+  fun: Type 1
+  country: Switzerland
+  region: Bern
   grade: "T6"
   rating: 2
   points:

@@ -3,8 +3,8 @@ title: Loch Ness 360° as a three day hike
 date: 2021-05-15T22:00:00+01:00
 tags:
   - hiking
-  - country/scotland
 facts:
+  country: Scotland
   rating: 4
 ---
 

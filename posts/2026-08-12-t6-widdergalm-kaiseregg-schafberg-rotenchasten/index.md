@@ -2,12 +2,9 @@
 title: "T6 Widdergalm - Kaiseregg - Schafberg - Rotenchasten"
 published: false
 date: 2026-08-12T12:00:00+02:00
-tags:
-  - t-grade/t6
-  - country/switzerland
-  - canton/bern
-  - canton/fribourg
 facts:
+  country: Switzerland
+  region: [Bern, Fribourg]
   grade: "T6"
   # TODO: rating (1-5)
   points:

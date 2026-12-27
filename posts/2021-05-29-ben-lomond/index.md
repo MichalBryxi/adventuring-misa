@@ -4,8 +4,8 @@ date: 2021-05-29T11:56:46+01:00
 tags:
   - munro
   - hiking
-  - country/scotland
 facts:
+  country: Scotland
   rating: 2
   distance: 12.71
   ascent: 936

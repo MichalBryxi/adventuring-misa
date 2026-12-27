@@ -1,12 +1,10 @@
 ---
 title: "T6 First - Bunderspitz"
 date: 2026-07-08T12:00:00+02:00
-tags:
-  - t-grade/t6
-  - fun/type-1
-  - country/switzerland
-  - canton/bern
 facts:
+  fun: Type 1
+  country: Switzerland
+  region: Bern
   grade: "T6"
   rating: 5
   points:

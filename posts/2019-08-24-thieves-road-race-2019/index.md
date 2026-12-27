@@ -4,8 +4,8 @@ date: 2019-08-24T09:23:03+01:00
 tags:
   - running
   - race
-  - country/scotland
 facts:
+  country: Scotland
   rating: 2
   location: "[UK - Scotland - Peebles](https://goo.gl/maps/PzCZTYbym2fDngAq8)"
   distance: 69.7

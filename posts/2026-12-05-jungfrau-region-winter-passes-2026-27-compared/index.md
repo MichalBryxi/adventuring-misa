@@ -4,8 +4,9 @@ date: 2026-12-05T12:00:00+01:00
 tags:
   - tip
   - skiing
-  - country/switzerland
-  - canton/bern
+facts:
+  country: Switzerland
+  region: Bern
 ---
 
 *This is a quick version. For a comprehensive, easy-to-follow guide that tells you which pass to buy for everyone coming along, and what it costs, use [Jungfrau Kung Fare](https://vast-ch.github.io/jungfrau-kung-fare/).*

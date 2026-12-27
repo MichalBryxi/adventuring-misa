@@ -3,8 +3,8 @@ title: Moy Rock
 date: 2021-06-26T08:02:42+01:00
 tags:
   - climbing
-  - country/scotland
 facts:
+  country: Scotland
   rating: 5
 ---
 

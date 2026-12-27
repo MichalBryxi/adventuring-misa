@@ -2,11 +2,9 @@
 title: "T6 Türmlihore"
 published: false
 date: 2026-08-26T12:00:00+02:00
-tags:
-  - t-grade/t6
-  - country/switzerland
-  - canton/bern
 facts:
+  country: Switzerland
+  region: Bern
   grade: "T6"
   # TODO: rating (1-5)
   points:

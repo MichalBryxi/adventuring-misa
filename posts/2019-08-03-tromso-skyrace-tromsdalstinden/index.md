@@ -4,8 +4,8 @@ date: 2019-08-03T09:23:03+01:00
 tags:
   - running
   - race
-  - country/norway
 facts:
+  country: Norway
   rating: 4
   location: "[Norway - Tromsø](https://goo.gl/maps/T6s1X6vdTHm5pBQt8)"
   distance: 32

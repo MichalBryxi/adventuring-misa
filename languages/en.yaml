@@ -1,10 +1,13 @@
-# The names of the tags that don't read right as their words
-# ("trail-running" shows as "Trail Running" by itself). Any of cowtent's own
-# words can be reworded here too, see
+# Any of cowtent's own words reworded, see
 # https://github.com/vast-ch/cowtent-core/blob/main/languages/en.yaml
-tags:
-  fun: Fun scale
-  fun/type-1: Type 1 fun
-  fun/type-2: Type 2 fun
-  fun/type-3: Type 3 fun
-  t-grade: T-grade
+# A tag that doesn't read right as its words ("trail-running" shows as
+# "Trail Running" by itself) gets its name under tags:.
+
+# The region of a post's facts is a Swiss canton
+post:
+  facts:
+    region: Canton
+tables:
+  adventures:
+    columns:
+      region: Canton

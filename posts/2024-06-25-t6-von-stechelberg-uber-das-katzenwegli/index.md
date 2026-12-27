@@ -1,12 +1,10 @@
 ---
 title: "T6 Von Stechelberg über das Katzenwegli"
 date: 2024-06-25T12:00:00+02:00
-tags:
-  - fun/type-3
-  - t-grade/t6
-  - country/switzerland
-  - canton/bern
 facts:
+  fun: Type 3
+  country: Switzerland
+  region: Bern
   grade: "T6"
   rating: 3
   points:

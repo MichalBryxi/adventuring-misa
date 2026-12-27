@@ -4,8 +4,8 @@ date: 2019-04-20T10:00:00+01:00
 published: true
 tags:
   - hiking
-  - country/scotland
 facts:
+  country: Scotland
   location: "UK - Scotland - Milngavie to Fort William"
   points:
     - name: "Milngavie"

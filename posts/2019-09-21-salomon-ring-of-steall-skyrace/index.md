@@ -4,8 +4,8 @@ date: 2019-09-21T17:53:33+01:00
 tags:
   - running
   - race
-  - country/scotland
 facts:
+  country: Scotland
   rating: 5
   location: "[UK - Scotland - Kinlochleven](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
   distance: 28.5

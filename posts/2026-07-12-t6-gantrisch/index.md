@@ -1,12 +1,10 @@
 ---
 title: "T6- Gantrisch"
 date: 2026-07-12T12:00:00+02:00
-tags:
-  - t-grade/t6-
-  - fun/type-1
-  - country/switzerland
-  - canton/bern
 facts:
+  fun: Type 1
+  country: Switzerland
+  region: Bern
   grade: "T6-"
   rating: 4
   points:

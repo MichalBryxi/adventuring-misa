@@ -3,8 +3,8 @@ title: Pinnacle Crag
 date: 2021-06-25T22:39:23+01:00
 tags:
   - climbing
-  - country/scotland
 facts:
+  country: Scotland
   rating: 4
 ---
 

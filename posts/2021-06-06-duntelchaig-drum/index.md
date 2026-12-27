@@ -3,8 +3,8 @@ title: Duntelchaig - Drum
 date: 2021-06-06T18:59:08+01:00
 tags:
   - climbing
-  - country/scotland
 facts:
+  country: Scotland
   rating: 3
 ---
 

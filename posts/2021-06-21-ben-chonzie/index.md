@@ -3,9 +3,9 @@ title: Ben Chonzie
 date: 2021-05-30T21:59:26+01:00
 tags:
   - hiking
-  - country/scotland
   - munro
 facts:
+  country: Scotland
   rating: 2
 ---
 

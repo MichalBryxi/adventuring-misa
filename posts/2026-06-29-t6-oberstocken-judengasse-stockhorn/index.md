@@ -1,12 +1,10 @@
 ---
 title: "T6 Oberstocken - Judengasse - Stockhorn"
 date: 2026-06-29T12:00:00+02:00
-tags:
-  - fun/type-3
-  - t-grade/t6
-  - country/switzerland
-  - canton/bern
 facts:
+  fun: Type 3
+  country: Switzerland
+  region: Bern
   grade: "T6"
   rating: 1
   points:
