@@ -26,6 +26,8 @@ colours:
 # The page my name links to, and the links under "Explore"
 about: about-me
 menu:
+  - label: Adventures
+    page: adventures
   - label: Races
     page: races
   - label: About me
