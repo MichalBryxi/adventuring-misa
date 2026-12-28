@@ -6,6 +6,11 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Czechia
+  location: "Štuperk"
+  distance: 6
+  duration: "0:31:33"
 race:
   date: 2016-04-26
   distance: 6

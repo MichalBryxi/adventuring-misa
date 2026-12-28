@@ -6,6 +6,17 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Bern
+  location: "Wengen"
+  distance: 7.8
+  ascent: 256
+  duration: "0:39:33"
+  links:
+    "Official website": "https://www.abendlauf-wengen.ch/"
+    "Strava": "https://www.strava.com/activities/9363705868"
 race:
   date: 2023-06-30
   distance: 7.78

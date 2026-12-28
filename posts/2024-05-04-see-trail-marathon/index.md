@@ -6,6 +6,19 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Bern
+  location: "Bönigen"
+  rating: 3
+  distance: 40.3
+  ascent: 1342
+  duration: "4:33:32"
+  movingTime: "4:27:45"
+  links:
+    "Official website": "https://seetrailmarathon.jimdofree.com/"
+    "Strava": "https://www.strava.com/activities/11329173183"
 race:
   date: 2024-05-04
   location: "Interlaken"

@@ -6,6 +6,18 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Scotland
+  location: "Whitelee Wind Farm"
+  rating: 4
+  distance: 50.5
+  ascent: 295
+  duration: "5:13:00"
+  movingTime: "4:58:52"
+  links:
+    "Official website": "http://www.breakingstrain.co.uk/run-the-blades/"
+    "Strava": "https://www.strava.com/activities/2547957232"
 race:
   date: 2019-07-20
   location: "Whitelee Wind Farm"

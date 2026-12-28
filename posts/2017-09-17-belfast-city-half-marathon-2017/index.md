@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Northern Ireland
+  location: "Belfast"
+  distance: 21.2
+  ascent: 121
+  duration: "1:32:59"
+  links:
+    "Strava": "https://www.strava.com/activities/1187853866"
 race:
   date: 2017-09-17
   distance: 21.1

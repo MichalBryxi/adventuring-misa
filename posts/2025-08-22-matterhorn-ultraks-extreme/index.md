@@ -6,6 +6,20 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Valais
+  location: "Zermatt"
+  rating: 5
+  distance: 27.1
+  ascent: 3011
+  duration: "6:45:49"
+  movingTime: "5:33:43"
+  links:
+    "Official website": "https://www.matterhorn-ultraks.ch/strecken/extreme"
+    "Results": "https://my.raceresult.com/337814/"
+    "Strava": "https://www.strava.com/activities/15546658306"
 race:
   date: 2025-08-22
   location: "Matterhorn"

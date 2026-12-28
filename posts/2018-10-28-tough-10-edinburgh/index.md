@@ -6,6 +6,15 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Scotland
+  location: "Edinburgh, Bonaly"
+  distance: 10.0
+  ascent: 363
+  duration: "0:52:25"
+  links:
+    "Strava": "https://www.strava.com/activities/1931954054"
 race:
   date: 2018-10-28
   distance: 10

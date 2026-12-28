@@ -6,6 +6,17 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Switzerland
+  region: Vaud
+  location: "Lake Geneva, Montreux"
+  distance: 54.0
+  ascent: 796
+  duration: "5:56:28"
+  movingTime: "5:45:21"
+  links:
+    "Official website": "https://www.runmate.org/en/"
+    "Strava": "https://www.strava.com/activities/12472113973"
 race:
   date: 2024-09-21
   location: "Lake Geneve"

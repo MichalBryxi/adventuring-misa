@@ -6,6 +6,16 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Scotland
+  location: "Edinburgh, Holyrood Park"
+  rating: 1
+  distance: 5.0
+  ascent: 78
+  duration: "0:20:52"
+  links:
+    "Official website": "https://edinburghwinterrun.com/"
+    "Strava": "https://www.strava.com/activities/3061508245"
 race:
   date: 2020-02-01
   location: "Edinburgh"

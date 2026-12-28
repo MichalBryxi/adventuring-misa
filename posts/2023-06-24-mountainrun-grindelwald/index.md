@@ -6,6 +6,17 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Bern
+  location: "Grindelwald"
+  distance: 7.6
+  ascent: 1089
+  duration: "1:17:36"
+  links:
+    "Official website": "https://mountainrungrindelwald.ch/"
+    "Strava": "https://www.strava.com/activities/9323921826"
 race:
   date: 2023-06-24
   distance: 7.63

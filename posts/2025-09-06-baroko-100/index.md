@@ -6,6 +6,18 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Czechia
+  location: "Plasy"
+  rating: 3
+  distance: 100.5
+  ascent: 2013
+  duration: "12:08:13"
+  movingTime: "11:42:26"
+  links:
+    "Official website": "https://barokomaraton.cz/trate/ultra-100-km/"
+    "Strava": "https://www.strava.com/activities/15717402081"
 race:
   date: 2025-09-06
   location: "W Czechia"

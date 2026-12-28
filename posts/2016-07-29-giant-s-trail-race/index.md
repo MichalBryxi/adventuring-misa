@@ -6,6 +6,15 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Northern Ireland
+  location: "Belfast, Giant's Ring"
+  distance: 9.9
+  ascent: 83
+  duration: "0:44:01"
+  links:
+    "Results": "http://www.dubrunners.org.uk/race/2016-giants-trail-race-results/"
+    "Strava": "https://www.strava.com/activities/657697103"
 race:
   date: 2016-07-29
   distance: 10

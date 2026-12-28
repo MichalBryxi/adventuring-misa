@@ -6,6 +6,13 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Northern Ireland
+  location: "Belfast"
+  distance: 6.7
+  duration: "0:25:55"
+  links:
+    "Strava": "https://www.strava.com/activities/780599146"
 race:
   date: 2016-11-20
   distance: 6.44

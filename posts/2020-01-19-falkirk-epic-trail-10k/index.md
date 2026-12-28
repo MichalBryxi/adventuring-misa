@@ -6,6 +6,17 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Scotland
+  location: "Falkirk, Callendar Park"
+  rating: 1
+  distance: 9.9
+  ascent: 148
+  duration: "0:48:21"
+  links:
+    "Official website": "https://toughrunneruk.com/events/falkirk-epic-trail-10k/"
+    "Strava": "https://www.strava.com/activities/3024799885"
 race:
   date: 2020-01-19
   location: "Falkirk"

@@ -6,6 +6,18 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Bern
+  location: "Wengen, Lauberhorn"
+  rating: 4
+  distance: 4.3
+  ascent: 831
+  duration: "0:58:44"
+  links:
+    "Official website": "https://www.jungfrau-marathon.ch/de/lauberhornrun.html"
+    "Strava": "https://www.strava.com/activities/11124820451"
 race:
   date: 2024-04-07
   location: "Grindelwald"

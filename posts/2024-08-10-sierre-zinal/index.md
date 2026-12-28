@@ -6,6 +6,20 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Valais
+  location: "Sierre - Zinal"
+  rating: 4
+  distance: 31.5
+  ascent: 2088
+  duration: "4:34:12"
+  movingTime: "4:24:17"
+  links:
+    "Official website": "https://www.sierre-zinal.com/"
+    "Results": "https://www.datasport.com/live/ranking/?racenr=26138#1_DB7EA8"
+    "Strava": "https://www.strava.com/activities/12111415133"
 race:
   date: 2024-08-10
   location: "Sierre"

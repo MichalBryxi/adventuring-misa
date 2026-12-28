@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Northern Ireland
+  location: "Comber"
+  distance: 10.4
+  ascent: 43
+  duration: "0:42:47"
+  links:
+    "Strava": "https://www.strava.com/activities/627504622"
 race:
   date: 2016-07-02
   distance: 10

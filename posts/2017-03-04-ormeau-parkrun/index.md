@@ -6,6 +6,15 @@ listed: false
 tags:
   - race
   - running
+  - parkrun
+facts:
+  country: Northern Ireland
+  location: "Belfast, Ormeau Park"
+  distance: 5.0
+  ascent: 11
+  duration: "0:19:24"
+  links:
+    "Strava": "https://www.strava.com/activities/886896456"
 race:
   date: 2017-03-04
   distance: 5

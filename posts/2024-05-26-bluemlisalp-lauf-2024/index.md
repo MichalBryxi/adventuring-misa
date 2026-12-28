@@ -6,6 +6,18 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Bern
+  location: "Reichenbach im Kandertal"
+  rating: 4
+  distance: 15.1
+  ascent: 789
+  duration: "1:34:38"
+  links:
+    "Official website": "https://bluemlisalp-lauf.ch/"
+    "Strava": "https://www.strava.com/activities/11501706775"
 race:
   date: 2024-05-26
   location: "Blüemisalp"

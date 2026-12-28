@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Czechia
+  location: "Plasy"
+  distance: 21.5
+  ascent: 404
+  duration: "1:56:50"
+  links:
+    "Strava": "https://www.strava.com/activities/879324716"
 race:
   date: 2014-09-06
   distance: 21.1

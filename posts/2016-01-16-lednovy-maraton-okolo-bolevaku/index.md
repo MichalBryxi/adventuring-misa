@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Czechia
+  location: "Plzeň, Bolevec"
+  distance: 9.9
+  ascent: 63
+  duration: "0:46:23"
+  links:
+    "Strava": "https://www.strava.com/activities/879028149"
 race:
   date: 2016-01-16
   distance: 10

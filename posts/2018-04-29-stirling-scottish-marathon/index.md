@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Scotland
+  location: "Stirling"
+  distance: 42.4
+  ascent: 267
+  duration: "3:28:25"
+  links:
+    "Strava": "https://www.strava.com/activities/1538659256"
 race:
   date: 2018-04-29
   distance: 42.2

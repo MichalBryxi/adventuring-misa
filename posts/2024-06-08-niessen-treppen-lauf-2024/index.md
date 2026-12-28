@@ -6,6 +6,19 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Switzerland
+  region: Bern
+  location: "Mülenen, Niesen"
+  rating: 3
+  distance: 4.6
+  ascent: 1618
+  duration: "1:30:50"
+  movingTime: "1:20:03"
+  links:
+    "Official website": "https://www.niesen.ch/treppenlauf/"
+    "Strava": "https://www.strava.com/activities/11600629943"
 race:
   date: 2024-06-08
   location: "Niesen"

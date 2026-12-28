@@ -6,6 +6,17 @@ listed: false
 tags:
   - race
   - running
+  - trail-running
+facts:
+  country: Scotland
+  location: "Glentress"
+  rating: 4
+  distance: 20.3
+  ascent: 544
+  duration: "2:13:07"
+  movingTime: "2:12:17"
+  links:
+    "Strava": "https://www.strava.com/activities/3121889585"
 race:
   date: 2020-02-22
   location: "Edinburgh"

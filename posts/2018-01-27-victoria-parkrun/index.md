@@ -6,6 +6,15 @@ listed: false
 tags:
   - race
   - running
+  - parkrun
+facts:
+  country: Northern Ireland
+  location: "Belfast, Victoria Park"
+  distance: 5.0
+  ascent: 19
+  duration: "0:20:25"
+  links:
+    "Strava": "https://www.strava.com/activities/1377204435"
 race:
   date: 2018-01-27
   distance: 5

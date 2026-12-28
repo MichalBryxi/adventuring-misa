@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Scotland
+  location: "Inverurie"
+  distance: 21.3
+  ascent: 224
+  duration: "1:37:27"
+  links:
+    "Strava": "https://www.strava.com/activities/1470724207"
 race:
   date: 2018-03-25
   distance: 21.1

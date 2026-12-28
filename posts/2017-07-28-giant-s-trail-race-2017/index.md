@@ -6,6 +6,14 @@ listed: false
 tags:
   - race
   - running
+facts:
+  country: Northern Ireland
+  location: "Belfast, Giant's Ring"
+  distance: 9.6
+  ascent: 114
+  duration: "0:44:16"
+  links:
+    "Strava": "https://www.strava.com/activities/1105908650"
 race:
   date: 2017-07-28
   distance: 10
