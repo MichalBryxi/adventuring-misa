@@ -4,17 +4,15 @@ date: 2021-05-22T09:19:42+01:00
 tags:
   - munro
   - hiking
-facts:
-  country: Scotland
-  rating: 4
-  distance: 26.51
-  ascent: 1231
-  movingTime: "6:59"
-  more:
-    "Parking": "[57.725036, -4.894009](https://goo.gl/maps/88oRueomLqyTJ6FG8)"
-  links:
-    "Strava": "https://www.strava.com/activities/5340874466"
-    "Walkhighlands": "https://www.walkhighlands.co.uk/fortwilliam/sgurr-mor.shtml"
+country: Scotland
+rating: 4
+distance: 26.51
+ascent: 1231
+movingTime: "6:59"
+"Parking": "[57.725036, -4.894009](https://goo.gl/maps/88oRueomLqyTJ6FG8)"
+links:
+  "Strava": "https://www.strava.com/activities/5340874466"
+  "Walkhighlands": "https://www.walkhighlands.co.uk/fortwilliam/sgurr-mor.shtml"
 ---
 
 Every Scottish hike that starts too easy will inevitably surprise you. An attempt to summit Sgùrr Mòr is one of those.

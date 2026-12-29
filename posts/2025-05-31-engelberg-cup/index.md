@@ -6,23 +6,18 @@ listed: false
 tags:
   - race
   - paragliding
-facts:
-  country: Switzerland
-  region: Nidwalden
-  location: "Wolfenschiessen - Engelberg"
-  rating: 4
-  distance: 7.9
-  ascent: 1068
-  duration: "2:31:16"
-  movingTime: "2:08:48"
-  links:
-    "Official website": "https://engelberg-cup.ch/en/"
-    "Strava": "https://www.strava.com/activities/14649716277"
-race:
-  date: 2025-05-31
-  location: "Wolfenschiessen"
-  type: "Hike&Fly"
-  rating: 4
+country: Switzerland
+region: Nidwalden
+location: "Wolfenschiessen - Engelberg"
+rating: 4
+distance: 7.9
+ascent: 1068
+duration: "2:31:16"
+movingTime: "2:08:48"
+links:
+  "Official website": "https://engelberg-cup.ch/en/"
+  "Strava": "https://www.strava.com/activities/14649716277"
+type: "Hike&Fly"
 ---
 
 First Hike&Fly comp!

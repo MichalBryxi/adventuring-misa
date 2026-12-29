@@ -3,25 +3,24 @@ title: "Running out of the Interlaken fog"
 date: 2026-12-06T12:58:00+01:00
 tags:
   - running
-facts:
-  country: Switzerland
-  region: Bern
-  rating: 5
-  points:
-    - name: "Interlaken"
-      altitude: 565
-    - name: "Roteflue"
-      altitude: 1731
-      latitude: 46.71621
-      longitude: 7.87932
-    - name: "Habkern"
-      altitude: 1067
-  distance: 17.3
-  ascent: 1433
-  duration: "3:25:04"
-  movingTime: "3:24:09"
-  links:
-    "Strava": "https://www.strava.com/activities/21251602843"
+country: Switzerland
+region: Bern
+rating: 5
+points:
+  - name: "Interlaken"
+    altitude: 565
+  - name: "Roteflue"
+    altitude: 1731
+    latitude: 46.71621
+    longitude: 7.87932
+  - name: "Habkern"
+    altitude: 1067
+distance: 17.3
+ascent: 1433
+duration: "3:25:04"
+movingTime: "3:24:09"
+links:
+  "Strava": "https://www.strava.com/activities/21251602843"
 ---
 
 *In the winter months a low blanket of cloud often hangs over Interlaken. No sunshine gets down to the valley, and everything turns dark, cold and a bit depressing. Spending the whole day down in the grey mist is not the best option.*

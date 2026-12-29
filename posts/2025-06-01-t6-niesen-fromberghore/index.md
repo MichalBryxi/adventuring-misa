@@ -1,29 +1,28 @@
 ---
 title: "T6 Niesen - Fromberghore"
 date: 2025-06-01T12:00:00+02:00
-facts:
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  rating: 4
-  points:
-    - name: "Niesen"
-      altitude: 2362
-      link: "https://de.wikipedia.org/wiki/Niesen_(Berg)"
-      latitude: 46.64619
-      longitude: 7.65237
-    - name: "Fromberghorn"
-      altitude: 2394
-      link: "https://de.wikipedia.org/wiki/Fromberghorn"
-      latitude: 46.63272
-      longitude: 7.62938
-  distance: 21.9
-  ascent: 2436
-  duration: "7:49:12"
-  movingTime: "7:32:14"
-  links:
-    "SAC route": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/fromberghore-682/berg-und-alpinwandern/1-etappe-niesengrat-vom-niesen-zum-maeggisserehore-4523/"
-    "Strava": "https://www.strava.com/activities/14662429207"
+country: Switzerland
+region: Bern
+grade: "T6"
+rating: 4
+points:
+  - name: "Niesen"
+    altitude: 2362
+    link: "https://de.wikipedia.org/wiki/Niesen_(Berg)"
+    latitude: 46.64619
+    longitude: 7.65237
+  - name: "Fromberghorn"
+    altitude: 2394
+    link: "https://de.wikipedia.org/wiki/Fromberghorn"
+    latitude: 46.63272
+    longitude: 7.62938
+distance: 21.9
+ascent: 2436
+duration: "7:49:12"
+movingTime: "7:32:14"
+links:
+  "SAC route": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/fromberghore-682/berg-und-alpinwandern/1-etappe-niesengrat-vom-niesen-zum-maeggisserehore-4523/"
+  "Strava": "https://www.strava.com/activities/14662429207"
 ---
 
 *Sun, exposure, an elevated heart rate and gorgeous views. I did not feel so happy in months.*

@@ -3,9 +3,8 @@ title: Duntelchaig - Drum
 date: 2021-06-06T18:59:08+01:00
 tags:
   - climbing
-facts:
-  country: Scotland
-  rating: 3
+country: Scotland
+rating: 3
 ---
 
 I never climbed a trad multi-pitch before. And one has to start somewhere, right? So why not at the most annoying multi-pitch trad climb ever?

@@ -4,31 +4,23 @@ date: 2019-08-03T09:23:03+01:00
 tags:
   - running
   - race
-facts:
-  country: Norway
-  rating: 4
-  location: "[Norway - Tromsø](https://goo.gl/maps/T6s1X6vdTHm5pBQt8)"
-  distance: 32
-  ascent: 1739
-  duration: "5:27:46"
-  links:
-    "Official website": "https://tromsoskyrace.com/"
-    "Photo album": "https://photos.app.goo.gl/rm1gYDrNx9mRv2p39"
-    "Strava": "https://www.strava.com/activities/2587033578"
-race:
-  date: 2019-08-03
-  location: "[Norway - Tromsø](https://goo.gl/maps/T6s1X6vdTHm5pBQt8)"
-  distance: 32
-  ascent: 1739
-  time: "5:27:46"
-  type: "Sky race"
-  rating: 5
-  price: "GBP 73"
-  winner: "2:58:02"
-  position: 281
-  starters: 422
-  category-position: 219
-  category-starters: 300
+country: Norway
+rating: 4
+location: "[Norway - Tromsø](https://goo.gl/maps/T6s1X6vdTHm5pBQt8)"
+distance: 32
+ascent: 1739
+duration: "5:27:46"
+links:
+  "Official website": "https://tromsoskyrace.com/"
+  "Photo album": "https://photos.app.goo.gl/rm1gYDrNx9mRv2p39"
+  "Strava": "https://www.strava.com/activities/2587033578"
+type: "Sky race"
+price: "GBP 73"
+winner: "2:58:02"
+position: 281
+starters: 422
+category-position: 219
+category-starters: 300
 ---
 
 Amazing views & heavy legs.

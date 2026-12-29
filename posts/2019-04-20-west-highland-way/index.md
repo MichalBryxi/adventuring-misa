@@ -4,84 +4,82 @@ date: 2019-04-20T10:00:00+01:00
 published: true
 tags:
   - hiking
-facts:
-  country: Scotland
-  location: "UK - Scotland - Milngavie to Fort William"
-  points:
-    - name: "Milngavie"
-      altitude: 37
-      latitude: 55.94210
-      longitude: -4.31831
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.31831%2C55.94210&x=-4.31831&y=55.94210&z=15"
-    - name: "Drymen"
-      altitude: 60
-      latitude: 56.06637
-      longitude: -4.43927
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.43927%2C56.06637&x=-4.43927&y=56.06637&z=15"
-    - name: "Conic Hill"
-      altitude: 350
-      latitude: 56.09621
-      longitude: -4.52734
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.52734%2C56.09621&x=-4.52734&y=56.09621&z=15"
-    - name: "Balmaha"
-      altitude: 20
-      latitude: 56.08485
-      longitude: -4.54138
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.54138%2C56.08485&x=-4.54138&y=56.08485&z=15"
-    - name: "Inversnaid"
-      altitude: 20
-      latitude: 56.24280
-      longitude: -4.68460
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.68460%2C56.24280&x=-4.68460&y=56.24280&z=15"
-    - name: "Inverarnan, Beinglas Farm"
-      altitude: 20
-      latitude: 56.33052
-      longitude: -4.71692
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.71692%2C56.33052&x=-4.71692&y=56.33052&z=15"
-    - name: "Tyndrum"
-      altitude: 245
-      latitude: 56.43595
-      longitude: -4.71075
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.71075%2C56.43595&x=-4.71075&y=56.43595&z=15"
-    - name: "Bridge of Orchy"
-      altitude: 170
-      latitude: 56.51769
-      longitude: -4.76872
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.76872%2C56.51769&x=-4.76872&y=56.51769&z=15"
-    - name: "Altnafeadh"
-      altitude: 300
-      latitude: 56.66445
-      longitude: -4.90333
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.90333%2C56.66445&x=-4.90333&y=56.66445&z=15"
-    - name: "Stob Mhic Mhartuin"
-      altitude: 707
-      latitude: 56.67542
-      longitude: -4.92649
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.92649%2C56.67542&x=-4.92649&y=56.67542&z=15"
-    - name: "Kinlochleven"
-      altitude: 15
-      latitude: 56.71397
-      longitude: -4.96197
-      link: "https://mapy.cz/turisticka?source=coor&id=-4.96197%2C56.71397&x=-4.96197&y=56.71397&z=15"
-    - name: "Fort William"
-      altitude: 20
-      latitude: 56.81633
-      longitude: -5.11393
-      link: "https://mapy.cz/turisticka?source=coor&id=-5.11393%2C56.81633&x=-5.11393&y=56.81633&z=15"
-  distance: 165.1
-  ascent: 3439
-  duration: "62:37:39"
-  movingTime: "38:00:13"
-  more:
-    "Days": "7"
-  links:
-    "Strava, day 1": "https://www.strava.com/activities/2305679701"
-    "Strava, day 2": "https://www.strava.com/activities/2308567448"
-    "Strava, day 3": "https://www.strava.com/activities/2311905892"
-    "Strava, day 4": "https://www.strava.com/activities/2317818019"
-    "Strava, day 5": "https://www.strava.com/activities/2317979065"
-    "Strava, day 6": "https://www.strava.com/activities/2318075822"
-    "Strava, day 7": "https://www.strava.com/activities/2320750008"
+country: Scotland
+location: "UK - Scotland - Milngavie to Fort William"
+points:
+  - name: "Milngavie"
+    altitude: 37
+    latitude: 55.94210
+    longitude: -4.31831
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.31831%2C55.94210&x=-4.31831&y=55.94210&z=15"
+  - name: "Drymen"
+    altitude: 60
+    latitude: 56.06637
+    longitude: -4.43927
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.43927%2C56.06637&x=-4.43927&y=56.06637&z=15"
+  - name: "Conic Hill"
+    altitude: 350
+    latitude: 56.09621
+    longitude: -4.52734
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.52734%2C56.09621&x=-4.52734&y=56.09621&z=15"
+  - name: "Balmaha"
+    altitude: 20
+    latitude: 56.08485
+    longitude: -4.54138
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.54138%2C56.08485&x=-4.54138&y=56.08485&z=15"
+  - name: "Inversnaid"
+    altitude: 20
+    latitude: 56.24280
+    longitude: -4.68460
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.68460%2C56.24280&x=-4.68460&y=56.24280&z=15"
+  - name: "Inverarnan, Beinglas Farm"
+    altitude: 20
+    latitude: 56.33052
+    longitude: -4.71692
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.71692%2C56.33052&x=-4.71692&y=56.33052&z=15"
+  - name: "Tyndrum"
+    altitude: 245
+    latitude: 56.43595
+    longitude: -4.71075
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.71075%2C56.43595&x=-4.71075&y=56.43595&z=15"
+  - name: "Bridge of Orchy"
+    altitude: 170
+    latitude: 56.51769
+    longitude: -4.76872
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.76872%2C56.51769&x=-4.76872&y=56.51769&z=15"
+  - name: "Altnafeadh"
+    altitude: 300
+    latitude: 56.66445
+    longitude: -4.90333
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.90333%2C56.66445&x=-4.90333&y=56.66445&z=15"
+  - name: "Stob Mhic Mhartuin"
+    altitude: 707
+    latitude: 56.67542
+    longitude: -4.92649
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.92649%2C56.67542&x=-4.92649&y=56.67542&z=15"
+  - name: "Kinlochleven"
+    altitude: 15
+    latitude: 56.71397
+    longitude: -4.96197
+    link: "https://mapy.cz/turisticka?source=coor&id=-4.96197%2C56.71397&x=-4.96197&y=56.71397&z=15"
+  - name: "Fort William"
+    altitude: 20
+    latitude: 56.81633
+    longitude: -5.11393
+    link: "https://mapy.cz/turisticka?source=coor&id=-5.11393%2C56.81633&x=-5.11393&y=56.81633&z=15"
+distance: 165.1
+ascent: 3439
+duration: "62:37:39"
+movingTime: "38:00:13"
+"Days": "7"
+links:
+  "Strava, day 1": "https://www.strava.com/activities/2305679701"
+  "Strava, day 2": "https://www.strava.com/activities/2308567448"
+  "Strava, day 3": "https://www.strava.com/activities/2311905892"
+  "Strava, day 4": "https://www.strava.com/activities/2317818019"
+  "Strava, day 5": "https://www.strava.com/activities/2317979065"
+  "Strava, day 6": "https://www.strava.com/activities/2318075822"
+  "Strava, day 7": "https://www.strava.com/activities/2320750008"
 ---
 
 *165 km from the outskirts of Glasgow to the foot of Ben Nevis, with a tent on our backs.*

@@ -3,9 +3,8 @@ title: Pinnacle Crag
 date: 2021-06-25T22:39:23+01:00
 tags:
   - climbing
-facts:
-  country: Scotland
-  rating: 4
+country: Scotland
+rating: 4
 ---
 
 Closest **trad climbing** area from _Inverness_. Very short access. No gardening required.

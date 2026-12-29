@@ -1,27 +1,26 @@
 ---
 title: "T6 Oberstocken - Judengasse - Stockhorn"
 date: 2026-06-29T12:00:00+02:00
-facts:
-  fun: Type 3
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  rating: 1
-  points:
-    - name: "Oberstocken"
-    - name: "Stockhorn"
-      altitude: 2190
-      link: "https://de.wikipedia.org/wiki/Stockhorn"
-      latitude: 46.69401
-      longitude: 7.53774
-    - name: "Oberstocken"
-  distance: 14.0
-  ascent: 1576
-  duration: "4:38:00"
-  movingTime: "4:08:01"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/stockhorn-be-1887/mountain-hiking/von-nordosten-durch-die-judengasse-4416/"
-    "Strava": "https://www.strava.com/activities/19110640943"
+fun: Type 3
+country: Switzerland
+region: Bern
+grade: "T6"
+rating: 1
+points:
+  - name: "Oberstocken"
+  - name: "Stockhorn"
+    altitude: 2190
+    link: "https://de.wikipedia.org/wiki/Stockhorn"
+    latitude: 46.69401
+    longitude: 7.53774
+  - name: "Oberstocken"
+distance: 14.0
+ascent: 1576
+duration: "4:38:00"
+movingTime: "4:08:01"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/stockhorn-be-1887/mountain-hiking/von-nordosten-durch-die-judengasse-4416/"
+  "Strava": "https://www.strava.com/activities/19110640943"
 ---
 
 *Slippery when wet. Definitely a brown underwear day.*

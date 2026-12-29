@@ -1,32 +1,31 @@
 ---
 title: "T6 Tierlaufhorn"
 date: 2026-07-22T12:00:00+02:00
-facts:
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  rating: 4
-  points:
-    - name: "Allmiried"
-      altitude: 1430
-      latitude: 46.60010
-      longitude: 7.53616
-    - name: "Tierlaufhorn"
-      altitude: 2242
-      latitude: 46.57324
-      longitude: 7.52135
-    - name: "Riedli, Wiriehorn valley station"
-      altitude: 1030
-      latitude: 46.61269
-      longitude: 7.53364
-  distance: 12.6
-  ascent: 962
-  duration: "4:47:14"
-  movingTime: "4:17:11"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/tierlaufhore-tierlaufhorn-6194/mountain-hiking/ueber-den-nordgrat-6831/"
-    "Strava, 2 September 2024": "https://www.strava.com/activities/12305592235"
-    "Strava, 22 July 2026": "https://www.strava.com/activities/19417562782"
+country: Switzerland
+region: Bern
+grade: "T6"
+rating: 4
+points:
+  - name: "Allmiried"
+    altitude: 1430
+    latitude: 46.60010
+    longitude: 7.53616
+  - name: "Tierlaufhorn"
+    altitude: 2242
+    latitude: 46.57324
+    longitude: 7.52135
+  - name: "Riedli, Wiriehorn valley station"
+    altitude: 1030
+    latitude: 46.61269
+    longitude: 7.53364
+distance: 12.6
+ascent: 962
+duration: "4:47:14"
+movingTime: "4:17:11"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/tierlaufhore-tierlaufhorn-6194/mountain-hiking/ueber-den-nordgrat-6831/"
+  "Strava, 2 September 2024": "https://www.strava.com/activities/12305592235"
+  "Strava, 22 July 2026": "https://www.strava.com/activities/19417562782"
 ---
 
 *My nemesis from 2024.*

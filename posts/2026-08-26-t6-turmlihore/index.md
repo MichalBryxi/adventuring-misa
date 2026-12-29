@@ -2,26 +2,25 @@
 title: "T6 Türmlihore"
 published: false
 date: 2026-08-26T12:00:00+02:00
-facts:
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  # TODO: rating (1-5)
-  points:
-    - name: "Matten (St. Stephan)"
-    - name: "Türmlihore"
-      altitude: 2490
-      latitude: 46.51787
-      longitude: 7.51283
-    - name: "Matten (St. Stephan)"
-  distance: 23.2
-  ascent: 1668
-  duration: "7:14:57"
-  movingTime: "3:33:30"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/tuermlihore-9827/mountain-hiking/aus-dem-faermeltal-durch-das-ruegge-taelti-5-couloir-von-osten-6846/"
-    "Strava, 8 September 2024": "https://www.strava.com/activities/12357493943"
-    "Strava, 26 August 2026": "https://www.strava.com/activities/19910646601"
+country: Switzerland
+region: Bern
+grade: "T6"
+# TODO: rating (1-5)
+points:
+  - name: "Matten (St. Stephan)"
+  - name: "Türmlihore"
+    altitude: 2490
+    latitude: 46.51787
+    longitude: 7.51283
+  - name: "Matten (St. Stephan)"
+distance: 23.2
+ascent: 1668
+duration: "7:14:57"
+movingTime: "3:33:30"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/tuermlihore-9827/mountain-hiking/aus-dem-faermeltal-durch-das-ruegge-taelti-5-couloir-von-osten-6846/"
+  "Strava, 8 September 2024": "https://www.strava.com/activities/12357493943"
+  "Strava, 26 August 2026": "https://www.strava.com/activities/19910646601"
 ---
 
 *One of the projects I had to bail off from two years ago.*

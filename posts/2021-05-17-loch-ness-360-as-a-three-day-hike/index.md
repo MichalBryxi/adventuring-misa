@@ -3,9 +3,8 @@ title: Loch Ness 360° as a three day hike
 date: 2021-05-15T22:00:00+01:00
 tags:
   - hiking
-facts:
-  country: Scotland
-  rating: 4
+country: Scotland
+rating: 4
 ---
 
 Loch Ness 360° refers to a loop that joins [Great Glen Way](https://www.highland.gov.uk/greatglenway/) 

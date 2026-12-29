@@ -1,46 +1,45 @@
 ---
 title: "T6 Bütlasse NW ridge"
 date: 2024-08-21T12:00:00+02:00
-facts:
-  fun: Type 1
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  rating: 3
-  points:
-    - name: "Griesalp"
-      altitude: 1408
-      link: "https://en.wikipedia.org/wiki/Griesalp"
-      latitude: 46.54748
-      longitude: 7.76167
-    - name: "Sefinenfurgge"
-      altitude: 2612
-      link: "https://en.wikipedia.org/wiki/Sefinenfurgge"
-      latitude: 46.53156
-      longitude: 7.81292
-    - name: "Bütlasse"
-      altitude: 3193
-      link: "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buetlasse-buetlassa-264/"
-      latitude: 46.51874
-      longitude: 7.82011
-    - name: "Sefinenfurgge"
-      altitude: 2612
-    - name: "Rotstockhütte"
-      altitude: 2039
-      latitude: 46.54516
-      longitude: 7.8383
-    - name: "Gimmelwald"
-      altitude: 1363
-      link: "https://en.wikipedia.org/wiki/Gimmelwald"
-      latitude: 46.54714
-      longitude: 7.89349
-  distance: 20.9
-  ascent: 2093
-  duration: "7:28:58"
-  movingTime: "5:28:54"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buetlasse-buetlassa-264/mountain-hiking/von-der-griesalp-ueber-den-nw-grat-2842/"
-    "Strava": "https://www.strava.com/activities/12206106428"
+fun: Type 1
+country: Switzerland
+region: Bern
+grade: "T6"
+rating: 3
+points:
+  - name: "Griesalp"
+    altitude: 1408
+    link: "https://en.wikipedia.org/wiki/Griesalp"
+    latitude: 46.54748
+    longitude: 7.76167
+  - name: "Sefinenfurgge"
+    altitude: 2612
+    link: "https://en.wikipedia.org/wiki/Sefinenfurgge"
+    latitude: 46.53156
+    longitude: 7.81292
+  - name: "Bütlasse"
+    altitude: 3193
+    link: "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buetlasse-buetlassa-264/"
+    latitude: 46.51874
+    longitude: 7.82011
+  - name: "Sefinenfurgge"
+    altitude: 2612
+  - name: "Rotstockhütte"
+    altitude: 2039
+    latitude: 46.54516
+    longitude: 7.8383
+  - name: "Gimmelwald"
+    altitude: 1363
+    link: "https://en.wikipedia.org/wiki/Gimmelwald"
+    latitude: 46.54714
+    longitude: 7.89349
+distance: 20.9
+ascent: 2093
+duration: "7:28:58"
+movingTime: "5:28:54"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buetlasse-buetlassa-264/mountain-hiking/von-der-griesalp-ueber-den-nw-grat-2842/"
+  "Strava": "https://www.strava.com/activities/12206106428"
 ---
 
 *So far the nicest scramble around here.*

@@ -4,31 +4,23 @@ date: 2019-09-20T17:53:33+01:00
 tags:
   - running
   - race
-facts:
-  country: Scotland
-  rating: 4
-  location: "[UK - Scotland - Peebles](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
-  distance: 4.98
-  ascent: 1018
-  duration: "1:17:31"
-  links:
-    "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
-    "Strava": "https://www.strava.com/activities/2724984368/overview"
-    "Relive": "https://www.relive.cc/view/vXvLYYApp1O"
-race:
-  date: 2019-09-20
-  location: "[UK - Scotland - Peebles](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
-  distance: 4.98
-  ascent: 1018
-  time: "1:17:31"
-  type: "Vertical"
-  rating: 4
-  price: "GBP 30"
-  winner: "0:44:43"
-  position: 94
-  starters: 199
-  category-position: 48
-  category-starters: 68
+country: Scotland
+rating: 4
+location: "[UK - Scotland - Peebles](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
+distance: 4.98
+ascent: 1018
+duration: "1:17:31"
+links:
+  "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
+  "Strava": "https://www.strava.com/activities/2724984368/overview"
+  "Relive": "https://www.relive.cc/view/vXvLYYApp1O"
+type: "Vertical"
+price: "GBP 30"
+winner: "0:44:43"
+position: 94
+starters: 199
+category-position: 48
+category-starters: 68
 ---
 
 A vertical kilometre is a very niche type of sport for a very special kind of people.

@@ -7,21 +7,16 @@ tags:
   - race
   - running
   - parkrun
-facts:
-  country: Northern Ireland
-  location: "Belfast, Ormeau Park"
-  distance: 4.9
-  ascent: 11
-  duration: "0:21:11"
-  links:
-    "Strava": "https://www.strava.com/activities/546796251"
-race:
-  date: 2016-04-16
-  distance: 5
-  time: "0:21:11"
-  position: 25
-  starters: 317
-  category-position: 2
+country: Northern Ireland
+location: "Belfast, Ormeau Park"
+distance: 4.9
+ascent: 11
+duration: "0:21:11"
+links:
+  "Strava": "https://www.strava.com/activities/546796251"
+position: 25
+starters: 317
+category-position: 2
 ---
 
 1st ParkRun

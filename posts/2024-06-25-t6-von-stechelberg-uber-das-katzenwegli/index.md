@@ -1,29 +1,28 @@
 ---
 title: "T6 Von Stechelberg über das Katzenwegli"
 date: 2024-06-25T12:00:00+02:00
-facts:
-  fun: Type 3
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  rating: 3
-  points:
-    - name: "Stechelberg"
-      altitude: 910
-      link: "https://en.wikipedia.org/wiki/Stechelberg"
-      latitude: 46.55532
-      longitude: 7.90201
-    - name: "Silberhornhütte"
-      altitude: 2663
-      link: "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/silberhornhuette-sac-2147000249/"
-      latitude: 46.54904
-      longitude: 7.93358
-  distance: 13.8
-  ascent: 1820
-  duration: "5:36"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/silberhornhuette-sac-2147000249/mountain-hiking/von-stechelberg-ueber-das-katzenwegli-6805/"
-    "Strava": "https://www.strava.com/activities/11735388468"
+fun: Type 3
+country: Switzerland
+region: Bern
+grade: "T6"
+rating: 3
+points:
+  - name: "Stechelberg"
+    altitude: 910
+    link: "https://en.wikipedia.org/wiki/Stechelberg"
+    latitude: 46.55532
+    longitude: 7.90201
+  - name: "Silberhornhütte"
+    altitude: 2663
+    link: "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/silberhornhuette-sac-2147000249/"
+    latitude: 46.54904
+    longitude: 7.93358
+distance: 13.8
+ascent: 1820
+duration: "5:36"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/silberhornhuette-sac-2147000249/mountain-hiking/von-stechelberg-ueber-das-katzenwegli-6805/"
+  "Strava": "https://www.strava.com/activities/11735388468"
 ---
 
 *The T6 that taught me what “mandatory” means.*

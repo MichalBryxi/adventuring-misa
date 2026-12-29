@@ -1,31 +1,30 @@
 ---
 title: "T6 First - Bunderspitz"
 date: 2026-07-08T12:00:00+02:00
-facts:
-  fun: Type 1
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  rating: 5
-  points:
-    - name: "Allmenalp"
-    - name: "First"
-      altitude: 2548
-      latitude: 46.50479
-      longitude: 7.64295
-    - name: "Bunderspitz"
-      altitude: 2546
-      link: "https://de.wikipedia.org/wiki/Bunderspitz"
-      latitude: 46.49249
-      longitude: 7.62038
-    - name: "Allmenalp"
-  distance: 10.0
-  ascent: 1197
-  duration: "5:33:12"
-  movingTime: "2:25:11"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/first-kandersteg-629/mountain-hiking/ueberschreitung-zum-bunderspitz-allmegrat-6251/"
-    "Strava": "https://www.strava.com/activities/19229872709"
+fun: Type 1
+country: Switzerland
+region: Bern
+grade: "T6"
+rating: 5
+points:
+  - name: "Allmenalp"
+  - name: "First"
+    altitude: 2548
+    latitude: 46.50479
+    longitude: 7.64295
+  - name: "Bunderspitz"
+    altitude: 2546
+    link: "https://de.wikipedia.org/wiki/Bunderspitz"
+    latitude: 46.49249
+    longitude: 7.62038
+  - name: "Allmenalp"
+distance: 10.0
+ascent: 1197
+duration: "5:33:12"
+movingTime: "2:25:11"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/first-kandersteg-629/mountain-hiking/ueberschreitung-zum-bunderspitz-allmegrat-6251/"
+  "Strava": "https://www.strava.com/activities/19229872709"
 ---
 
 *The nicest, scrambliest, easiest and most enjoyable T6 there is.*

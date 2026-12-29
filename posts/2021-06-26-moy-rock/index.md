@@ -3,9 +3,8 @@ title: Moy Rock
 date: 2021-06-26T08:02:42+01:00
 tags:
   - climbing
-facts:
-  country: Scotland
-  rating: 5
+country: Scotland
+rating: 5
 ---
 
 Most popular **sport climbing** area around _Inverness_. Very short access. Well climbed, but some of the routes in the shadows are covered in moss. 

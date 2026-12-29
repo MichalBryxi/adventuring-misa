@@ -4,10 +4,7 @@
 # "Trail Running" by itself) gets its name under tags:.
 
 # The region of a post's facts is a Swiss canton
-post:
-  facts:
-    region: Canton
-tables:
+views:
   adventures:
     columns:
       region: Canton

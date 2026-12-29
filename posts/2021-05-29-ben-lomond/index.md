@@ -4,15 +4,14 @@ date: 2021-05-29T11:56:46+01:00
 tags:
   - munro
   - hiking
-facts:
-  country: Scotland
-  rating: 2
-  distance: 12.71
-  ascent: 936
-  movingTime: "3:31"
-  links:
-    "Strava": "https://www.strava.com/activities/5378395027"
-    "Walkhighlands": "https://www.walkhighlands.co.uk/lochlomond/ben-lomond.shtml"
+country: Scotland
+rating: 2
+distance: 12.71
+ascent: 936
+movingTime: "3:31"
+links:
+  "Strava": "https://www.strava.com/activities/5378395027"
+  "Walkhighlands": "https://www.walkhighlands.co.uk/lochlomond/ben-lomond.shtml"
 ---
 
 Ben Lomond holds two records: 

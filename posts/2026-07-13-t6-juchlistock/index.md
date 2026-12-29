@@ -2,24 +2,23 @@
 title: "T6 Juchlistock"
 published: false
 date: 2026-07-13T12:00:00+02:00
-facts:
-  country: Switzerland
-  region: Bern
-  grade: "T6"
-  # TODO: rating (1-5)
-  points:
-    - name: "Räterichsbodensee"
-    - name: "Juchlistock"
-      altitude: 2166
-      latitude: 46.586
-      longitude: 8.30105
-  distance: 12.9
-  ascent: 1392
-  duration: "7:26:17"
-  movingTime: "6:32:53"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/juchlistock-976/mountain-hiking/ueberschreitung-suedostgrat-suedwestgrat-1265/"
-    "Strava": "https://www.strava.com/activities/19294568334"
+country: Switzerland
+region: Bern
+grade: "T6"
+# TODO: rating (1-5)
+points:
+  - name: "Räterichsbodensee"
+  - name: "Juchlistock"
+    altitude: 2166
+    latitude: 46.586
+    longitude: 8.30105
+distance: 12.9
+ascent: 1392
+duration: "7:26:17"
+movingTime: "6:32:53"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/juchlistock-976/mountain-hiking/ueberschreitung-suedostgrat-suedwestgrat-1265/"
+  "Strava": "https://www.strava.com/activities/19294568334"
 ---
 
 *Going up: five stars, mucho fun, super cute. Going down: flip me, never again.*

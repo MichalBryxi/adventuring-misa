@@ -1,34 +1,33 @@
 ---
 title: "T6- Leissigrat"
 date: 2026-06-24T12:00:00+02:00
-facts:
-  country: Switzerland
-  region: Bern
-  grade: "T6-"
-  rating: 4
-  points:
-    - name: "Saxeten"
-      altitude: 1103
-      link: "https://de.wikipedia.org/wiki/Saxeten"
-      latitude: 46.63606
-      longitude: 7.833063
-    - name: "Morgenberghorn"
-      altitude: 2249
-      link: "https://de.wikipedia.org/wiki/Morgenberghorn"
-      latitude: 46.6222
-      longitude: 7.79357
-    - name: "Leissigen"
-      altitude: 575
-      link: "https://de.wikipedia.org/wiki/Leissigen"
-      latitude: 46.654201
-      longitude: 7.77394
-  distance: 13.9
-  ascent: 1218
-  duration: "4:38:41"
-  movingTime: "4:38:11"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/morgenberghorn-1214/mountain-hiking/leissiggrat-6482/"
-    "Strava": "https://www.strava.com/activities/19054127721"
+country: Switzerland
+region: Bern
+grade: "T6-"
+rating: 4
+points:
+  - name: "Saxeten"
+    altitude: 1103
+    link: "https://de.wikipedia.org/wiki/Saxeten"
+    latitude: 46.63606
+    longitude: 7.833063
+  - name: "Morgenberghorn"
+    altitude: 2249
+    link: "https://de.wikipedia.org/wiki/Morgenberghorn"
+    latitude: 46.6222
+    longitude: 7.79357
+  - name: "Leissigen"
+    altitude: 575
+    link: "https://de.wikipedia.org/wiki/Leissigen"
+    latitude: 46.654201
+    longitude: 7.77394
+distance: 13.9
+ascent: 1218
+duration: "4:38:41"
+movingTime: "4:38:11"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/morgenberghorn-1214/mountain-hiking/leissiggrat-6482/"
+  "Strava": "https://www.strava.com/activities/19054127721"
 ---
 
 *An evening run up a grassy ridge, down in the sunset.*

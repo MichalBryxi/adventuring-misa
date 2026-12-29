@@ -4,21 +4,15 @@ date: 2023-09-17T07:27:49+02:00
 tags:
   - running
   - race
-facts:
-  country: Sweden
-  location: "Swedish High Coast"
-  distance: 225
-  more:
-    "Dates": "17 - 23 September 2023"
-    "Duration": "5 days"
-    "Average daily distance": "45 km/day"
-race:
-  date: 2023-09-17
-  location: "Swedish High Coast"
-  distance: 225
-  type: "Trail"
-  rating: 5
-  price: "CHF 1074"
+country: Sweden
+location: "Swedish High Coast"
+distance: 225
+"Dates": "17 - 23 September 2023"
+"Duration": "5 days"
+"Average daily distance": "45 km/day"
+type: "Trail"
+rating: 5
+price: "CHF 1074"
 ---
 
 First times are always special. First kiss, first tattoo, first multi-stage race. They don't have to be good or bad, they are just special. And exactly that was my first multi-stage event called [Run For Love](https://triberunforlove.com/).

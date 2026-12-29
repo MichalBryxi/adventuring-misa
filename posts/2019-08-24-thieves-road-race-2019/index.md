@@ -4,30 +4,22 @@ date: 2019-08-24T09:23:03+01:00
 tags:
   - running
   - race
-facts:
-  country: Scotland
-  rating: 2
-  location: "[UK - Scotland - Peebles](https://goo.gl/maps/PzCZTYbym2fDngAq8)"
-  distance: 69.7
-  ascent: 1690
-  duration: "10:06:42"
-  links:
-    "Photo album": "https://photos.app.goo.gl/SYag7819YM22XT4JA"
-    "Strava": "https://www.strava.com/activities/2648084820/overview"
-race:
-  date: 2019-08-24
-  location: "[UK - Scotland - Peebles](https://goo.gl/maps/PzCZTYbym2fDngAq8)"
-  distance: 69.7
-  ascent: 1690
-  time: "10:06:42"
-  type: "Ultra"
-  rating: 3
-  price: "GBP 42"
-  winner: "7:42:44"
-  position: 17
-  starters: 41
-  category-position: 4
-  category-starters: 9
+country: Scotland
+rating: 2
+location: "[UK - Scotland - Peebles](https://goo.gl/maps/PzCZTYbym2fDngAq8)"
+distance: 69.7
+ascent: 1690
+duration: "10:06:42"
+links:
+  "Photo album": "https://photos.app.goo.gl/SYag7819YM22XT4JA"
+  "Strava": "https://www.strava.com/activities/2648084820/overview"
+type: "Ultra"
+price: "GBP 42"
+winner: "7:42:44"
+position: 17
+starters: 41
+category-position: 4
+category-starters: 9
 ---
 
 Report from my first proper ultra.

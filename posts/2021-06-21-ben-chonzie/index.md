@@ -4,9 +4,8 @@ date: 2021-05-30T21:59:26+01:00
 tags:
   - hiking
   - munro
-facts:
-  country: Scotland
-  rating: 2
+country: Scotland
+rating: 2
 ---
 
 For [Hogmanay](https://en.wikipedia.org/wiki/Hogmanay) 2020 we tried to summit **Ben Chonzie** from the **Loch Turret reservoir**. Unfortunately, we underestimated what seemed like a mild winter and had to bail off 2km from the summit because of knee-deep snow and horrible winds.

@@ -1,36 +1,35 @@
 ---
 title: "T6- Gantrisch"
 date: 2026-07-12T12:00:00+02:00
-facts:
-  fun: Type 1
-  country: Switzerland
-  region: Bern
-  grade: "T6-"
-  rating: 4
-  points:
-    - name: "Weissenburg"
-    - name: "Morgetepass"
-      altitude: 1959
-      latitude: 46.69943
-      longitude: 7.44047
-    - name: "Gantrisch"
-      altitude: 2175
-      link: "https://de.wikipedia.org/wiki/Gantrisch"
-      latitude: 46.70469
-      longitude: 7.45076
-    - name: "Leiterepass"
-      altitude: 1905
-      latitude: 46.70477
-      longitude: 7.45792
-    - name: "Weissenburg"
-  distance: 24.2
-  ascent: 1846
-  duration: "4:35:32"
-  movingTime: "3:35:45"
-  links:
-    "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/mountain-hiking/nordgrat-6535/"
-    "Klettersteig Gantrisch (SAC)": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/via-ferrata/gantrisch-via-ferrata-294/"
-    "Strava": "https://www.strava.com/activities/19280582475"
+fun: Type 1
+country: Switzerland
+region: Bern
+grade: "T6-"
+rating: 4
+points:
+  - name: "Weissenburg"
+  - name: "Morgetepass"
+    altitude: 1959
+    latitude: 46.69943
+    longitude: 7.44047
+  - name: "Gantrisch"
+    altitude: 2175
+    link: "https://de.wikipedia.org/wiki/Gantrisch"
+    latitude: 46.70469
+    longitude: 7.45076
+  - name: "Leiterepass"
+    altitude: 1905
+    latitude: 46.70477
+    longitude: 7.45792
+  - name: "Weissenburg"
+distance: 24.2
+ascent: 1846
+duration: "4:35:32"
+movingTime: "3:35:45"
+links:
+  "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/mountain-hiking/nordgrat-6535/"
+  "Klettersteig Gantrisch (SAC)": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/via-ferrata/gantrisch-via-ferrata-294/"
+  "Strava": "https://www.strava.com/activities/19280582475"
 ---
 
 *Why sit on a bus for another hour when you can spend 40 extra minutes going uphill instead?*

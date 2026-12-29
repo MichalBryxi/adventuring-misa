@@ -6,14 +6,14 @@ width: full
 
 ## Races by year
 
-```table
-template: races
-view: all
+```view
+view: races
+layout: all
 ```
 
 ## Race totals by year
 
-```table
-template: races
-view: years
+```view
+view: races
+layout: years
 ```
