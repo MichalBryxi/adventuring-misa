@@ -1,0 +1,10 @@
+- label: Adventures
+  page: index
+- label: Races
+  items:
+    - label: Year by year
+      page: races-all
+    - label: Stats
+      page: races-statistics
+- label: About me
+  page: about-me

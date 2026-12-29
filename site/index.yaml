@@ -23,16 +23,6 @@ colours:
   - "#2d5bff"
 # url: https://adventuring-misa.pudr.com  (Netlify gives the blog its address)
 
-# The page my name links to, and the links under "Explore"
-about: about-me
-menu:
-  - label: Adventures
-    page: index
-  - label: Races
-    page: races
-  - label: About me
-    page: about-me
-
 language: en
 theme: alps
 

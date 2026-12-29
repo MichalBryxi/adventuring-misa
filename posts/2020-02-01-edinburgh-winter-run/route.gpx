@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Adventuring Míša" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>Edinburgh Winter Run</name><link href="https://adventuring-misa.pudr.com/2020-02-01-edinburgh-winter-run"><text>Adventuring Míša</text></link></metadata>
+  <metadata><name>Edinburgh Winter Run</name><link href="https://adventuring-misa.pudr.com/adventure/2020-02-01-edinburgh-winter-run"><text>Adventuring Míša</text></link></metadata>
   <trk><name>Edinburgh Winter Run</name><trkseg>
       <trkpt lat="55.951533" lon="-3.166410"><ele>40</ele></trkpt>
       <trkpt lat="55.952294" lon="-3.162815"><ele>41</ele></trkpt>

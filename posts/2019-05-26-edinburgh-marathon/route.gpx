@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Adventuring Míša" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>Edinburgh marathon</name><link href="https://adventuring-misa.pudr.com/2019-05-26-edinburgh-marathon"><text>Adventuring Míša</text></link></metadata>
+  <metadata><name>Edinburgh marathon</name><link href="https://adventuring-misa.pudr.com/adventure/2019-05-26-edinburgh-marathon"><text>Adventuring Míša</text></link></metadata>
   <trk><name>Edinburgh marathon</name><trkseg>
       <trkpt lat="55.945933" lon="-3.189132"><ele>93</ele></trkpt>
       <trkpt lat="55.945613" lon="-3.189713"><ele>93</ele></trkpt>

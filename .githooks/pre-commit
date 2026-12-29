@@ -1,0 +1,6 @@
+#!/bin/sh
+# Before every save to GitHub (a commit): the new photos and GPX files made
+# smaller (cowtent optimise --staged: AVIF covering 1600x1200 with its GPS
+# and capture time, GPX tracks at most 1500 points), and the smaller ones
+# saved in their place. Never stops the save: a file it can't do goes as it is.
+pnpm --silent exec cowtent optimise --staged || true

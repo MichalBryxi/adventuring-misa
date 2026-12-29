@@ -4,7 +4,9 @@
   "description": "Adventuring Míša, Michal Bryxí's outdoor blog, on cowtent",
   "scripts": {
     "build": "pnpm update cowtent-core && cowtent build",
-    "start": "cowtent start"
+    "start": "cowtent start",
+    "optimise": "cowtent optimise",
+    "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
     "cowtent-core": "github:vast-ch/cowtent-core"
