@@ -12,7 +12,6 @@ location: "Mourne Mountains"
 distance: 30.8
 ascent: 2576
 duration: "7:58:58"
-movingTime: "7:38:37"
 references:
   "Strava": "https://www.strava.com/activities/1130185713"
 winner: "5:52:18"

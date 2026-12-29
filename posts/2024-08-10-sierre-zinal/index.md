@@ -14,7 +14,6 @@ rating: 4
 distance: 31.5
 ascent: 2088
 duration: "4:34:12"
-movingTime: "4:24:17"
 references:
   "Official website": "https://www.sierre-zinal.com/"
   "Results": "https://www.datasport.com/live/ranking/?racenr=26138#1_DB7EA8"

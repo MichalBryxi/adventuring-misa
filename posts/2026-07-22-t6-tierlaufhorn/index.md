@@ -21,7 +21,6 @@ points:
 distance: 12.6
 ascent: 962
 duration: "4:47:14"
-movingTime: "4:17:11"
 references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/tierlaufhore-tierlaufhorn-6194/mountain-hiking/ueber-den-nordgrat-6831/"
   "Strava, 2 September 2024": "https://www.strava.com/activities/12305592235"

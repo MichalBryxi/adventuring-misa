@@ -17,8 +17,6 @@ The *tl;dr* is: You can significantly increase battery life by restricting some 
 > 
 > FusedTrack is activated automatically during running and trail running when Ultra or Endurance battery mode is chosen and it improves the tracking and distance accuracy between the GPS readings. Endurance mode uses a GPS reading interval of 1 minute and Ultra mode a GPS reading interval of 2 minutes.
 
-![Suunto 9 battery modes](./01.avif)
-
 ## My test
 
 I have an easy **~10 km** [loop behind the house](https://www.strava.com/routes/21594781) that is my go-to when I don't want to think too hard about my daily run. I went for a run using **Performance** mode, then with **Endurance** and finally using **Ultra** settings on my watch. My runs have been pretty consistent. And although I don't expect the pace to be the same, the distance should match pretty much perfectly:
@@ -29,9 +27,7 @@ I have an easy **~10 km** [loop behind the house](https://www.strava.com/routes/
 | Endurance | 9.32 km | +0.04 km | +0.431% |
 | Ultra | 9.25 km | -0.03 km | -0.323% |
 
-These results are surprisingly good. If I zoom on the map very close I will be able to see the different granularity of different modes:
-
-![Map precision comparison](./02.avif)
+These results are surprisingly good. If I zoom on the map very close I will be able to see the different granularity of different modes.
 
 ## Problems with Strava import
 

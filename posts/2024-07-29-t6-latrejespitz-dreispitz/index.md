@@ -37,7 +37,6 @@ points:
 distance: 18.9
 ascent: 1698
 duration: "5:13:44"
-movingTime: "4:45:59"
 references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/dreispitz-523/mountain-hiking/"
   "Strava": "https://www.strava.com/activities/12009908882"

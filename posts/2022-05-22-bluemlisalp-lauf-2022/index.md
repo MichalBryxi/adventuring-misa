@@ -14,7 +14,6 @@ rating: 3
 distance: 15.8
 ascent: 737
 duration: "1:39:22"
-movingTime: "1:38:09"
 references:
   "Official website": "https://bluemlisalp-lauf.ch/"
   "Results": "https://trackmaxx.ch/results/?race=bll22&c=f86d5221-68f7-4e45-a4ce-3df6ec8710ba&p=4"

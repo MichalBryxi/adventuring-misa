@@ -8,7 +8,7 @@ country: Scotland
 rating: 2
 distance: 12.71
 ascent: 936
-movingTime: "3:31"
+duration: "3:31"
 references:
   "Strava": "https://www.strava.com/activities/5378395027"
   "Walkhighlands": "https://www.walkhighlands.co.uk/lochlomond/ben-lomond.shtml"

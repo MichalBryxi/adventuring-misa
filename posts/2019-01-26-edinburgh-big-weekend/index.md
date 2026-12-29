@@ -13,7 +13,6 @@ rating: 3
 distance: 6.9
 ascent: 86
 duration: "0:43:34"
-movingTime: "0:38:09"
 references:
   "Strava": "https://www.strava.com/activities/2104114893"
 type: "Orienteering"

@@ -13,7 +13,6 @@ rating: 4
 distance: 50.5
 ascent: 295
 duration: "5:13:00"
-movingTime: "4:58:52"
 references:
   "Official website": "http://www.breakingstrain.co.uk/run-the-blades/"
   "Strava": "https://www.strava.com/activities/2547957232"

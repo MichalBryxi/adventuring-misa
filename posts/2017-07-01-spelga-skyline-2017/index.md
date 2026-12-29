@@ -12,7 +12,6 @@ location: "Mourne Mountains, Spelga"
 distance: 22.0
 ascent: 1794
 duration: "5:09:09"
-movingTime: "4:40:48"
 references:
   "Strava": "https://www.strava.com/activities/1062546134"
 winner: "2:39:59"

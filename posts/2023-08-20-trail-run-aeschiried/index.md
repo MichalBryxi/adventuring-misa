@@ -13,7 +13,6 @@ location: "Aeschiried"
 distance: 27.3
 ascent: 1879
 duration: "5:14:56"
-movingTime: "4:46:13"
 references:
   "Official website": "https://trail-maniacs.ch/trail-run-aeschiried/"
   "Strava": "https://www.strava.com/activities/9685360519"

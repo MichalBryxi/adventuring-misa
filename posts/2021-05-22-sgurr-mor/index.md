@@ -8,7 +8,7 @@ country: Scotland
 rating: 4
 distance: 26.51
 ascent: 1231
-movingTime: "6:59"
+duration: "6:59"
 "Parking": "[57.725036, -4.894009](https://goo.gl/maps/88oRueomLqyTJ6FG8)"
 references:
   "Strava": "https://www.strava.com/activities/5340874466"

@@ -14,7 +14,6 @@ rating: 5
 distance: 27.1
 ascent: 3011
 duration: "6:45:49"
-movingTime: "5:33:43"
 references:
   "Official website": "https://www.matterhorn-ultraks.ch/strecken/extreme"
   "Results": "https://my.raceresult.com/337814/"

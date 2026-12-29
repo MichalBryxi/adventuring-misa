@@ -18,7 +18,6 @@ points:
 distance: 17.3
 ascent: 1433
 duration: "3:25:04"
-movingTime: "3:24:09"
 references:
   "Strava": "https://www.strava.com/activities/21251602843"
 ---

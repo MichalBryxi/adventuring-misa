@@ -25,10 +25,6 @@ to translate places names into GPS coordinates.
 
 Up to date resulting GPX can be downloaded from [MagicPass2GPX project GitHub / Magic Pass.gpx][5].
 
-## Screenshot
-
-![Magic Pass places on a map](./01.avif)
-
 ## Final notes
 
 I'm happy to help out with similar projects,

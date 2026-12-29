@@ -12,7 +12,6 @@ location: "Lake Geneva, Montreux"
 distance: 54.0
 ascent: 796
 duration: "5:56:28"
-movingTime: "5:45:21"
 references:
   "Official website": "https://www.runmate.org/en/"
   "Strava": "https://www.strava.com/activities/12472113973"

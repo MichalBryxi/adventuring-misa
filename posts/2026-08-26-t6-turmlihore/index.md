@@ -16,7 +16,6 @@ points:
 distance: 23.2
 ascent: 1668
 duration: "7:14:57"
-movingTime: "3:33:30"
 references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/tuermlihore-9827/mountain-hiking/aus-dem-faermeltal-durch-das-ruegge-taelti-5-couloir-von-osten-6846/"
   "Strava, 8 September 2024": "https://www.strava.com/activities/12357493943"

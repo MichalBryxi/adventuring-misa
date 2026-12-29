@@ -70,7 +70,6 @@ points:
 distance: 165.1
 ascent: 3439
 duration: "62:37:39"
-movingTime: "38:00:13"
 "Days": "7"
 references:
   "Strava, day 1": "https://www.strava.com/activities/2305679701"

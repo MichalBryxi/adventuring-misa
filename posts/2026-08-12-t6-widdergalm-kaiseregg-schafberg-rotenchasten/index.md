@@ -29,7 +29,6 @@ points:
 distance: 28.5
 ascent: 2524
 duration: "10:07:40"
-movingTime: "6:33:37"
 references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/schafberg-be-1672/mountain-hiking/walop-runde-widdergalm-kaiseregg-schafberg-rotenchasten-1781/"
   "Strava": "https://www.strava.com/activities/19713928899"

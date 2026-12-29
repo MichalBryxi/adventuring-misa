@@ -25,7 +25,6 @@ points:
 distance: 24.2
 ascent: 1846
 duration: "4:35:32"
-movingTime: "3:35:45"
 references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/mountain-hiking/nordgrat-6535/"
   "Klettersteig Gantrisch (SAC)": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/via-ferrata/gantrisch-via-ferrata-294/"

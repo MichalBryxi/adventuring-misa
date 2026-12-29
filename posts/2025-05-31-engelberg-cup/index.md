@@ -13,7 +13,6 @@ rating: 4
 distance: 7.9
 ascent: 1068
 duration: "2:31:16"
-movingTime: "2:08:48"
 references:
   "Official website": "https://engelberg-cup.ch/en/"
   "Strava": "https://www.strava.com/activities/14649716277"
