@@ -27,7 +27,7 @@ colours:
 about: about-me
 menu:
   - label: Adventures
-    page: adventures
+    page: index
   - label: Races
     page: races
   - label: About me
