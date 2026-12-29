@@ -10,7 +10,7 @@ location: "[UK - Scotland - Peebles](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)"
 distance: 4.98
 ascent: 1018
 duration: "1:17:31"
-links:
+references:
   "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
   "Strava": "https://www.strava.com/activities/2724984368/overview"
   "Relive": "https://www.relive.cc/view/vXvLYYApp1O"

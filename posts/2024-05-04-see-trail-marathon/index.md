@@ -15,7 +15,7 @@ distance: 40.3
 ascent: 1342
 duration: "4:33:32"
 movingTime: "4:27:45"
-links:
+references:
   "Official website": "https://seetrailmarathon.jimdofree.com/"
   "Strava": "https://www.strava.com/activities/11329173183"
 type: "Trail"

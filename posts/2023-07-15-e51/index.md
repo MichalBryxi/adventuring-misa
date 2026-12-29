@@ -15,7 +15,7 @@ distance: 53.0
 ascent: 2783
 duration: "9:09:32"
 movingTime: "8:27:44"
-links:
+references:
   "Official website": "https://eiger.utmb.world/races/e51"
   "Results": "https://live.utmb.world/eigerultratrail/2023/E51"
   "Strava": "https://www.strava.com/activities/9456266356"

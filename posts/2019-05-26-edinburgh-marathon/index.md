@@ -12,7 +12,7 @@ rating: 5
 distance: 42.7
 ascent: 28
 duration: "3:29:38"
-links:
+references:
   "Strava": "https://www.strava.com/activities/2398743544"
 type: "Road"
 price: "GBP 60"

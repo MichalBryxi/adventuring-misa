@@ -72,7 +72,7 @@ ascent: 3439
 duration: "62:37:39"
 movingTime: "38:00:13"
 "Days": "7"
-links:
+references:
   "Strava, day 1": "https://www.strava.com/activities/2305679701"
   "Strava, day 2": "https://www.strava.com/activities/2308567448"
   "Strava, day 3": "https://www.strava.com/activities/2311905892"

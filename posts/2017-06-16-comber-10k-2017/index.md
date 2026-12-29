@@ -11,7 +11,7 @@ location: "Comber"
 distance: 10.1
 ascent: 74
 duration: "0:41:36"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1039751054"
 winner: "0:32:30"
 position: 92

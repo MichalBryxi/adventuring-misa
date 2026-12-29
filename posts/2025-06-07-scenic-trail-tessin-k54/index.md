@@ -15,7 +15,7 @@ distance: 56.0
 ascent: 3818
 duration: "9:22:23"
 movingTime: "8:50:10"
-links:
+references:
   "Official website": "https://scenictrail.ch/en/"
   "Strava": "https://www.strava.com/activities/14725072494"
 type: "Ultra"

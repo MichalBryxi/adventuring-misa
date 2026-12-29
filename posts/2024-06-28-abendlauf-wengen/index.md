@@ -12,7 +12,7 @@ location: "Wengen"
 rating: 3
 distance: 8
 ascent: 280
-links:
+references:
   "Official website": "https://www.abendlauf-wengen.ch/"
 type: "Road"
 price: "CHF 25"

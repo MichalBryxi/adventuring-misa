@@ -10,7 +10,7 @@ location: "[UK - Scotland - Kinlochleven](https://goo.gl/maps/QZEhFqK7aTtBJTvh8)
 distance: 28.5
 ascent: 2468
 duration: "6:34:24"
-links:
+references:
   "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
   "Strava": "https://www.strava.com/activities/2728138351/overview"
   "Relive": "https://www.relive.cc/view/vxOQAAYmX2O"

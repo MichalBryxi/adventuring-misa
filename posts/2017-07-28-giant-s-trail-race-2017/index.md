@@ -11,7 +11,7 @@ location: "Belfast, Giant's Ring"
 distance: 9.6
 ascent: 114
 duration: "0:44:16"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1105908650"
 winner: "0:33:17"
 position: 48

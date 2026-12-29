@@ -12,7 +12,7 @@ location: "Belfast, Ormeau Park"
 distance: 4.9
 ascent: 11
 duration: "0:21:11"
-links:
+references:
   "Strava": "https://www.strava.com/activities/546796251"
 position: 25
 starters: 317

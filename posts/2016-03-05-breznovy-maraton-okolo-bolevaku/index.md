@@ -11,7 +11,7 @@ location: "Plzeň, Bolevec"
 distance: 9.9
 ascent: 62
 duration: "0:43:45"
-links:
+references:
   "Strava": "https://www.strava.com/activities/878994354"
 winner: "0:37:19"
 position: 19

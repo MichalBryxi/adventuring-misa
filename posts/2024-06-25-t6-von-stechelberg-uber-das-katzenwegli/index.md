@@ -20,7 +20,7 @@ points:
 distance: 13.8
 ascent: 1820
 duration: "5:36"
-links:
+references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/silberhornhuette-sac-2147000249/mountain-hiking/von-stechelberg-ueber-das-katzenwegli-6805/"
   "Strava": "https://www.strava.com/activities/11735388468"
 ---

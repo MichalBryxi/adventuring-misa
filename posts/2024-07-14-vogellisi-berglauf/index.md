@@ -14,7 +14,7 @@ rating: 4
 distance: 12.8
 ascent: 872
 duration: "1:25:06"
-links:
+references:
   "Official website": "https://www.vogellisi-berglauf.ch/berglauf"
   "Strava": "https://www.strava.com/activities/11884038150"
 type: "Trail"

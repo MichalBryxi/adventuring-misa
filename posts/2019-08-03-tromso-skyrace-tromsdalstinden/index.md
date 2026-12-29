@@ -10,7 +10,7 @@ location: "[Norway - Tromsø](https://goo.gl/maps/T6s1X6vdTHm5pBQt8)"
 distance: 32
 ascent: 1739
 duration: "5:27:46"
-links:
+references:
   "Official website": "https://tromsoskyrace.com/"
   "Photo album": "https://photos.app.goo.gl/rm1gYDrNx9mRv2p39"
   "Strava": "https://www.strava.com/activities/2587033578"

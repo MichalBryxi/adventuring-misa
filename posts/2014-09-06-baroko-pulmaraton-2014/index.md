@@ -11,7 +11,7 @@ location: "Plasy"
 distance: 21.5
 ascent: 404
 duration: "1:56:50"
-links:
+references:
   "Strava": "https://www.strava.com/activities/879324716"
 winner: "1:26:10"
 position: 104

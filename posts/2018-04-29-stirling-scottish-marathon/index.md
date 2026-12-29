@@ -11,7 +11,7 @@ location: "Stirling"
 distance: 42.4
 ascent: 267
 duration: "3:28:25"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1538659256"
 winner: "2:29:19"
 position: 209

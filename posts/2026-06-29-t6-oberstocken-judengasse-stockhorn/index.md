@@ -18,7 +18,7 @@ distance: 14.0
 ascent: 1576
 duration: "4:38:00"
 movingTime: "4:08:01"
-links:
+references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/stockhorn-be-1887/mountain-hiking/von-nordosten-durch-die-judengasse-4416/"
   "Strava": "https://www.strava.com/activities/19110640943"
 ---

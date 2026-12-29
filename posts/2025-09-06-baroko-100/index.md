@@ -14,7 +14,7 @@ distance: 100.5
 ascent: 2013
 duration: "12:08:13"
 movingTime: "11:42:26"
-links:
+references:
   "Official website": "https://barokomaraton.cz/trate/ultra-100-km/"
   "Strava": "https://www.strava.com/activities/15717402081"
 type: "Ultra"

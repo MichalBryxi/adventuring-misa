@@ -15,7 +15,7 @@ distance: 51.0
 ascent: 4159
 duration: "10:22:50"
 movingTime: "8:22:41"
-links:
+references:
   "Strava": "https://www.strava.com/activities/19865912250"
 type: "Trail"
 winner: "9:40:00"

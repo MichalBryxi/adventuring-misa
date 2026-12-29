@@ -13,7 +13,7 @@ location: "Grindelwald"
 distance: 7.6
 ascent: 1089
 duration: "1:17:36"
-links:
+references:
   "Official website": "https://mountainrungrindelwald.ch/"
   "Strava": "https://www.strava.com/activities/9323921826"
 winner: "0:50:49"

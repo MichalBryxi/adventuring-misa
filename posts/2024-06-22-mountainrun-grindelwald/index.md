@@ -14,7 +14,7 @@ rating: 2
 distance: 7.6
 ascent: 1117
 duration: "1:10:32"
-links:
+references:
   "Official website": "https://mountainrungrindelwald.ch/"
   "Strava": "https://www.strava.com/activities/11710030543"
 type: "Vertical"

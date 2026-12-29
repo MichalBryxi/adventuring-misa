@@ -11,7 +11,7 @@ location: "Plzeň"
 distance: 11.3
 ascent: 265
 duration: "1:08:29"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1005105910"
 ---
 

@@ -12,7 +12,7 @@ location: "Edinburgh, Bonaly"
 distance: 10.0
 ascent: 363
 duration: "0:52:25"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1931954054"
 winner: "0:43:34"
 position: 15

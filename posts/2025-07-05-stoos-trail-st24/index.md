@@ -15,7 +15,7 @@ distance: 24.1
 ascent: 1653
 duration: "3:07:07"
 movingTime: "3:01:31"
-links:
+references:
   "Official website": "https://www.stoostrail.ch/en/st24"
   "Results": "https://results.datasport.com/de/anlass/stoos-trail-2025/participant/bryxi-michal"
   "Strava": "https://www.strava.com/activities/15012281574"

@@ -14,7 +14,7 @@ distance: 3.5
 ascent: 732
 duration: "0:45:55"
 movingTime: "0:39:21"
-links:
+references:
   "Strava": "https://www.strava.com/activities/6172660225"
 winner: "0:26:36"
 position: 67

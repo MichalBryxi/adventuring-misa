@@ -10,7 +10,7 @@ distance: 20.63
 ascent: 1316
 movingTime: "5:03"
 "Parking": "[57.840167218662415, -5.215196767640914](https://goo.gl/maps/YNkV2ew7gk4MyXWQ7), can get pretty busy"
-links:
+references:
   "Strava": "https://www.strava.com/activities/5430832371"
   "Walkhighlands": "https://www.walkhighlands.co.uk/ullapool/anteallach.shtml"
 ---

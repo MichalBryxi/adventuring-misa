@@ -11,7 +11,7 @@ location: "Lisburn"
 distance: 21.2
 ascent: 108
 duration: "1:37:41"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1047805917"
 winner: "1:11:35"
 position: 125

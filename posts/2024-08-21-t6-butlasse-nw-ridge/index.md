@@ -37,7 +37,7 @@ distance: 20.9
 ascent: 2093
 duration: "7:28:58"
 movingTime: "5:28:54"
-links:
+references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buetlasse-buetlassa-264/mountain-hiking/von-der-griesalp-ueber-den-nw-grat-2842/"
   "Strava": "https://www.strava.com/activities/12206106428"
 ---

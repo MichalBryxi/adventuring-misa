@@ -15,7 +15,7 @@ distance: 52.8
 ascent: 2931
 duration: "8:17:42"
 movingTime: "7:52:57"
-links:
+references:
   "Official website": "https://eiger.utmb.world/races/e51"
   "Results": "https://live.utmb.world/eigerultratrail/2024/runners/5388"
   "Strava": "https://www.strava.com/activities/11935536682"

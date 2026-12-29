@@ -14,7 +14,7 @@ rating: 4
 distance: 12.6
 ascent: 791
 duration: "1:18:11"
-links:
+references:
   "Official website": "https://www.vogellisi-berglauf.ch/"
   "Results": "https://trackmaxx.ch/results/?race=vbl25&c=106c1604-6bec-4cfc-83ba-a333caff7de9"
   "Strava": "https://www.strava.com/activities/15097995862"

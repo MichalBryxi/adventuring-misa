@@ -14,7 +14,7 @@ rating: 3
 distance: 4.2
 ascent: 703
 duration: "0:46:10"
-links:
+references:
   "Official website": "https://www.jungfrau-marathon.ch/de/harderrunrace.html"
   "Results": "https://www.datasport.com/live/ranking/?lang=EN&racenr=25191#7_36138D"
   "Strava": "https://www.strava.com/activities/9808998575"

@@ -11,7 +11,7 @@ location: "Inverurie"
 distance: 21.3
 ascent: 224
 duration: "1:37:27"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1470724207"
 winner: "1:12:52"
 position: 62

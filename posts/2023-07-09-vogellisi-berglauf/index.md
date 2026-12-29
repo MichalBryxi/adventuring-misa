@@ -13,7 +13,7 @@ location: "Adelboden"
 distance: 12.7
 ascent: 811
 duration: "1:27:52"
-links:
+references:
   "Official website": "https://www.vogellisi-berglauf.ch/"
   "Strava": "https://www.strava.com/activities/9416847606"
 winner: "0:57:47"

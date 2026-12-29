@@ -10,7 +10,7 @@ country: Northern Ireland
 location: "Belfast"
 distance: 6.7
 duration: "0:25:55"
-links:
+references:
   "Strava": "https://www.strava.com/activities/780599146"
 winner: "0:24:04"
 position: 4

@@ -14,7 +14,7 @@ rating: 4
 distance: 15.1
 ascent: 789
 duration: "1:34:38"
-links:
+references:
   "Official website": "https://bluemlisalp-lauf.ch/"
   "Strava": "https://www.strava.com/activities/11501706775"
 type: "Trail"

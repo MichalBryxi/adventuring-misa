@@ -11,7 +11,7 @@ location: "Belfast, Divis"
 distance: 10.1
 ascent: 235
 duration: "0:48:30"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1108515904"
 winner: "0:38:40"
 position: 26

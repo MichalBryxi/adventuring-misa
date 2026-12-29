@@ -13,7 +13,7 @@ location: "Wengen"
 distance: 7.8
 ascent: 256
 duration: "0:39:33"
-links:
+references:
   "Official website": "https://www.abendlauf-wengen.ch/"
   "Strava": "https://www.strava.com/activities/9363705868"
 winner: "0:28:49"

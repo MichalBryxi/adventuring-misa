@@ -20,7 +20,7 @@ distance: 21.9
 ascent: 2436
 duration: "7:49:12"
 movingTime: "7:32:14"
-links:
+references:
   "SAC route": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/fromberghore-682/berg-und-alpinwandern/1-etappe-niesengrat-vom-niesen-zum-maeggisserehore-4523/"
   "Strava": "https://www.strava.com/activities/14662429207"
 ---

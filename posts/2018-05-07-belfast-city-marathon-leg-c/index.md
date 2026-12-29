@@ -11,7 +11,7 @@ location: "Belfast"
 distance: 11.5
 ascent: 126
 duration: "0:49:05"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1555327473"
 ---
 

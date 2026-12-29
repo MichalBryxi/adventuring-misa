@@ -10,7 +10,7 @@ location: "[UK - Scotland - Peebles](https://goo.gl/maps/PzCZTYbym2fDngAq8)"
 distance: 69.7
 ascent: 1690
 duration: "10:06:42"
-links:
+references:
   "Photo album": "https://photos.app.goo.gl/SYag7819YM22XT4JA"
   "Strava": "https://www.strava.com/activities/2648084820/overview"
 type: "Ultra"

@@ -12,7 +12,7 @@ location: "Belfast, Victoria Park"
 distance: 5.0
 ascent: 19
 duration: "0:20:25"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1377204435"
 winner: "0:16:58"
 position: 12

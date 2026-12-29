@@ -17,7 +17,7 @@ distance: 18.3
 ascent: 1386
 duration: "6:06:13"
 movingTime: "3:48:23"
-links:
+references:
   "Strava": "https://www.strava.com/activities/19556741089"
 ---
 

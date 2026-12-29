@@ -43,7 +43,7 @@ distance: 11.3
 ascent: 1746
 duration: "5:00:23"
 movingTime: "3:00:39"
-links:
+references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/bietenhorn-schwarzbirg-177/mountain-hiking/nordgrat-4192/"
   "Strava, 15 July": "https://www.strava.com/activities/11893160545"
   "Strava, 25 July": "https://www.strava.com/activities/11977378745"

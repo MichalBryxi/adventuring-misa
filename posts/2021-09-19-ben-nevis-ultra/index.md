@@ -14,7 +14,7 @@ distance: 42.3
 ascent: 2393
 duration: "8:20:16"
 movingTime: "6:52:59"
-links:
+references:
   "Official website": "http://www.skylinescotland.com/ben-nevis-ultra/"
   "Strava": "https://www.strava.com/activities/5987715895"
 type: "Trail"

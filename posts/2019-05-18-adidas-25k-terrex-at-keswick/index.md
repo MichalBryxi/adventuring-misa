@@ -14,7 +14,7 @@ distance: 26.1
 ascent: 424
 duration: "2:45:53"
 movingTime: "2:42:01"
-links:
+references:
   "Official website": "https://www.keswickmountainfestival.co.uk/event/25-trail-race/"
   "Strava": "https://www.strava.com/activities/2377284791"
 type: "Trail"

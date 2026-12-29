@@ -14,7 +14,7 @@ rating: 5
 distance: 20.5
 ascent: 1086
 duration: "2:28:39"
-links:
+references:
   "Official website": "https://www.aletsch-halbmarathon.ch/de/fuer-laeufer/aletsch-halbmarathon/strecke"
   "Results": "https://www.datasport.com/live/ranking/?racenr=27933#1_DB7EA8"
   "Strava": "https://www.strava.com/activities/14951150304"

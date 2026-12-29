@@ -11,7 +11,7 @@ location: "Belfast, Giant's Ring"
 distance: 9.9
 ascent: 83
 duration: "0:44:01"
-links:
+references:
   "Results": "http://www.dubrunners.org.uk/race/2016-giants-trail-race-results/"
   "Strava": "https://www.strava.com/activities/657697103"
 winner: "0:33:53"

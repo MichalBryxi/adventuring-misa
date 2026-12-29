@@ -12,7 +12,7 @@ rating: 1
 distance: 5.0
 ascent: 78
 duration: "0:20:52"
-links:
+references:
   "Official website": "https://edinburghwinterrun.com/"
   "Strava": "https://www.strava.com/activities/3061508245"
 type: "Road"

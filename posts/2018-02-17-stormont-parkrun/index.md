@@ -12,7 +12,7 @@ location: "Belfast, Stormont"
 distance: 4.8
 ascent: 29
 duration: "0:19:44"
-links:
+references:
   "Strava": "https://www.strava.com/activities/1411383997"
 winner: "0:02:50"
 position: 11

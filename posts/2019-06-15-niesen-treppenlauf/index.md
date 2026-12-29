@@ -15,7 +15,7 @@ distance: 4.0
 ascent: 1669
 duration: "1:31:44"
 movingTime: "1:11:33"
-links:
+references:
   "Official website": "https://www.niesen.ch/treppenlauf/"
   "Strava": "https://www.strava.com/activities/2450874033"
 type: "Vertical"
