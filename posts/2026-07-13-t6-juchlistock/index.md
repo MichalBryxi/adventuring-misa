@@ -42,7 +42,9 @@ The **crux** is right under the top and is just a couple of ~**grade 2** climbin
 
 From the top we had to traverse South West on some incredibly massive boulders that look like they started collapsing, but then someone froze them in time. It's a spectacle view and a really fun scramble.
 
-At some point the route turns South towards **Grimselsee** and the descent on the most slippery, wet, ugly and overgrown terrain starts. Nothing on that is dangerous, but it's just not fun. I would actually recommend to go back the same way towards **Räterichsbodensee**.
+At some point the route turns South towards **Grimselsee** and the descent on the most slippery, wet, ugly and overgrown terrain starts. Nothing on that is dangerous, but it's just not fun. The waterfalls at the end next to the lake are cute though. And snacks at **Grimsel Hospiz** are handy.
+
+But I would actually recommend instead to do the traverse on the ridge (that's fun) and then turn around and go back the same way towards North to **Räterichsbodensee**.
 
 ## Learnings
 
