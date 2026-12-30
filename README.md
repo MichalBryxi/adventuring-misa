@@ -10,16 +10,15 @@ site/menu.yaml                  the menu
 site/cover - ….jpg              the sidebar photo, its alt text in its name
 site/favicon.svg                the icon
 languages/en.yaml               names of the tags, words reworded
-posts/<date>-<slug>/index.md    a post at /adventure/<date>-<slug>
-posts/<...>/cover - ….jpg       its cover: "cover - The alt text.jpg"
-posts/<...>/gallery/            its gallery: "01 - The caption.jpg"
+posts/<date>-<slug>/index.md    a post at /post/<date>-<slug>
+posts/<...>/gallery/            its gallery: "01 - The caption.jpg", its
+                                cover "cover - The alt text.jpg"
 pages/index/index.md            the home, every adventure at /
-pages/adventure/index.md        an adventure's page, /adventure/<post>
-pages/race/index.md             a race's page, /race/<post>
 pages/races-all/index.md        the races year by year, /page/races-all
 pages/races-statistics/index.md the races' graphs, /page/races-statistics
 pages/about-me/index.md         the About me page, /page/about-me
-views/*.yaml                    how the pages show the posts
+views/lists/*.yaml              how the pages list the posts
+views/posts/index.yaml          how a post's page shows it
 ```
 
 ```sh
