@@ -1,12 +1,14 @@
 ---
 title: "Jungfrau Region winter passes 2026/27 compared"
-excerpt: "This is a quick version. For a comprehensive, easy-to-follow guide that tells you which pass to buy for everyone coming along, and what it costs, use [Jungfrau Kung Fare](https://vast-ch.github.io/jungfrau-kung-fare/)."
+excerpt: "This is a quick version. For a comprehensive, easy-to-follow guide that tells you which pass to buy for everyone coming along, and what it costs, use Jungfrau Kung Fare."
 date: 2026-12-05T12:00:00+01:00
 tags:
   - tip
   - skiing
 country: Switzerland
 region: Bern
+references:
+  "Jungfrau Kung Fare": "https://vast-ch.github.io/jungfrau-kung-fare/"
 ---
 There are many winter passes in the **Jungfrau Region** for **winter 2026/27**, each with its own prices and what it includes:
 

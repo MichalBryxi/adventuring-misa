@@ -1,6 +1,6 @@
 ---
 title: Moy Rock
-excerpt: "Most popular **sport climbing** area around _Inverness_. Very short access. Well climbed, but some of the routes in the shadows are covered in moss."
+excerpt: "Most popular sport climbing area around Inverness. Very short access. Well climbed, but some of the routes in the shadows are covered in moss."
 date: 2021-06-26T08:02:42+01:00
 tags:
   - climbing

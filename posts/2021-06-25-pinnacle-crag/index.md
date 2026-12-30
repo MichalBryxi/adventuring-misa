@@ -1,6 +1,6 @@
 ---
 title: Pinnacle Crag
-excerpt: "Closest **trad climbing** area from _Inverness_. Very short access. No gardening required."
+excerpt: "Closest trad climbing area from Inverness. Very short access. No gardening required."
 date: 2021-06-25T22:39:23+01:00
 tags:
   - climbing

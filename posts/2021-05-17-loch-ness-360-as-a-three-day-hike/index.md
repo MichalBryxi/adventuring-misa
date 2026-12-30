@@ -1,11 +1,14 @@
 ---
 title: Loch Ness 360° as a three day hike
-excerpt: "Loch Ness 360° refers to a loop that joins [Great Glen Way](https://www.highland.gov.uk/greatglenway/) and [The South Loch Ness Trail](https://www.visitinvernesslochness.com/blog/everything-you-need-to-know-about-the-south-loch-ness-trail) into one epic loop around the famous Lake Ness."
+excerpt: "Loch Ness 360° refers to a loop that joins Great Glen Way and The South Loch Ness Trail into one epic loop around the famous Lake Ness."
 date: 2021-05-15T22:00:00+01:00
 tags:
   - hiking
 country: Scotland
 rating: 4
+references:
+  "Great Glen Way": "https://www.highland.gov.uk/greatglenway/"
+  "South Loch Ness Trail": "https://www.visitinvernesslochness.com/blog/everything-you-need-to-know-about-the-south-loch-ness-trail"
 ---
 There are plenty of ways to break down the route. 
 From commonly used and chilled [six day itinerary](https://lochness360.com/about/), 

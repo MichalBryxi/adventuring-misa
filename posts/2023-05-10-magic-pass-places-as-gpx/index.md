@@ -1,10 +1,12 @@
 ---
 title: Magic Pass places as GPX
-excerpt: "Swiss love their passes that unlock a cheap access to places in nature. And I love having a good overview by having said places displayed in a [mapping app of my](https://www.locusmap.app) choice."
+excerpt: "Swiss love their passes that unlock a cheap access to places in nature. And I love having a good overview by having said places displayed in a mapping app of my choice."
 date: 2023-05-10T21:32:43+02:00
 tags:
   - tip
 country: Switzerland
+references:
+  "Locus Map": "https://www.locusmap.app"
 ---
 For this year I decided to buy [Magic Pass][2],
 which unlocks tons of travel destinations.

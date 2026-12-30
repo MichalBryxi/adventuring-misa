@@ -1,10 +1,12 @@
 ---
 title: Petzl Bindi battery life
-excerpt: "Good friend of mine recently replaced her [Petzl Bindi](https://www.petzl.com/INT/en/Sport/Headlamps/BINDI) headtorch, because the battery gave up and was not able to provide required time of illumination."
+excerpt: "Good friend of mine recently replaced her Petzl Bindi headtorch, because the battery gave up and was not able to provide required time of illumination."
 date: 2023-05-11T14:07:49+02:00
 tags:
   - review
   - gear
+references:
+  "Petzl Bindi": "https://www.petzl.com/INT/en/Sport/Headlamps/BINDI"
 ---
 So I decided to let mine undergo an empirical test.
 
