@@ -40,11 +40,11 @@ The hike starts up a valley full of cotton grass, with pink flowers between the 
 
 The **crux** is right under the summit: a couple of climbing moves of about **grade 2**. It's probably possible to go around them too, for anyone who doesn't let their ego turn those moves into a challenge.
 
-From the summit the route traverses south-west over incredibly massive boulders that look as if they had started collapsing and then someone froze them in time. A spectacular view and a really fun scramble.
+From the summit the route traverses west over incredibly massive boulders that look as if they had started collapsing and then someone froze them in time. A spectacular view and a really fun scramble.
 
 At some point the route turns south towards the **Grimselsee**, and the descent starts: the most slippery, wet, ugly and overgrown terrain. None of it is dangerous, it's just not fun. The waterfalls by the lake at the end are cute, though, and the snacks at the **Grimsel Hospiz** come in handy.
 
-Instead, I'd recommend doing the traverse along the ridge (the fun part), then turning around and going back north the same way, to the **Räterichsbodensee**.
+But still, instead, I'd recommend doing the traverse along the ridge (the fun part), then turning around and going back north the same way, to the **Räterichsbodensee**.
 
 ## Learnings
 
