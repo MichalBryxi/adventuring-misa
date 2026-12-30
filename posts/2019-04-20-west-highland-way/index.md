@@ -1,5 +1,6 @@
 ---
 title: "West Highland Way"
+excerpt: "165 km from the outskirts of Glasgow to the foot of Ben Nevis, with a tent on our backs."
 date: 2019-04-20T10:00:00+01:00
 published: true
 tags:

@@ -1,5 +1,6 @@
 ---
 title: Duntelchaig - Drum
+excerpt: "I never climbed a trad multi-pitch before. And one has to start somewhere, right? So why not at the most annoying multi-pitch trad climb ever?"
 date: 2021-06-06T18:59:08+01:00
 tags:
   - climbing

@@ -1,5 +1,6 @@
 ---
 title: "T6- Leissigrat"
+excerpt: "An evening run up a grassy ridge, down in the sunset."
 date: 2026-06-24T12:00:00+02:00
 country: Switzerland
 region: Bern

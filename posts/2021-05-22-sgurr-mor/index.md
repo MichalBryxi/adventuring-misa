@@ -1,5 +1,6 @@
 ---
 title: Sgùrr Mòr
+excerpt: "Every Scottish hike that starts too easy will inevitably surprise you. An attempt to summit Sgùrr Mòr is one of those."
 date: 2021-05-22T09:19:42+01:00
 tags:
   - munro

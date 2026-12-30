@@ -1,5 +1,6 @@
 ---
 title: "T6 Niesen - Fromberghore"
+excerpt: "Sun, exposure, an elevated heart rate and gorgeous views. I did not feel so happy in months."
 date: 2025-06-01T12:00:00+02:00
 country: Switzerland
 region: Bern

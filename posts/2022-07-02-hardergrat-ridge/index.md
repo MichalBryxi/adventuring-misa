@@ -1,5 +1,6 @@
 ---
 title: Hardergrat ridge
+excerpt: "If you Google the \"ridge hike in Switzerland\", you're going to find, in the top 10, maybe even top 3 Brienzergrat also known as Hardergrat ridge."
 date: 2022-07-02T07:54:32+02:00
 tags:
   - hiking

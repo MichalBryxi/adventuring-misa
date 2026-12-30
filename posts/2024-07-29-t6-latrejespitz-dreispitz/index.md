@@ -1,5 +1,6 @@
 ---
 title: "T6 Latrejespitz - Dreispitz"
+excerpt: "A cute little one: a massive ascent for a 200 m traverse."
 date: 2024-07-29T12:00:00+02:00
 fun: Type 1
 country: Switzerland

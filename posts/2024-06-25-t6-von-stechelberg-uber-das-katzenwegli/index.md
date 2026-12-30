@@ -1,5 +1,6 @@
 ---
 title: "T6 Von Stechelberg über das Katzenwegli"
+excerpt: "The T6 that taught me what “mandatory” means."
 date: 2024-06-25T12:00:00+02:00
 fun: Type 3
 country: Switzerland

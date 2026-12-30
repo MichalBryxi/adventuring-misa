@@ -1,5 +1,6 @@
 ---
 title: Tromsø skyrace - Tromsdalstinden
+excerpt: "Amazing views & heavy legs."
 date: 2019-08-03T09:23:03+01:00
 tags:
   - running

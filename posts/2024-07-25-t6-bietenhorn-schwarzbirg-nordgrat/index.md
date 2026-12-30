@@ -1,5 +1,6 @@
 ---
 title: "T6 Bietenhorn - Schwarzbirg Nordgrat"
+excerpt: "A T6 that barely feels like one."
 date: 2024-07-25T12:00:00+02:00
 fun: Type 1
 country: Switzerland

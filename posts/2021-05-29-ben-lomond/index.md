@@ -1,5 +1,6 @@
 ---
 title: Ben Lomond
+excerpt: "Ben Lomond holds two records: It is the most popular Munro. And geographically speaking it's the most South one."
 date: 2021-05-29T11:56:46+01:00
 tags:
   - munro

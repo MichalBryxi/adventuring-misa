@@ -1,5 +1,6 @@
 ---
 title: "Running out of the Interlaken fog"
+excerpt: "In the winter months a low blanket of cloud often hangs over Interlaken. No sunshine gets down to the valley, and everything turns dark, cold and a bit depressing."
 date: 2026-12-06T12:58:00+01:00
 tags:
   - running

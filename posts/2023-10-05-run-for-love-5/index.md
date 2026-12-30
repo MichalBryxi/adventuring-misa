@@ -1,5 +1,6 @@
 ---
 title: Run For Love 5
+excerpt: "First times are always special. First kiss, first tattoo, first multi-stage race. They don't have to be good or bad, they are just special."
 date: 2023-09-17T07:27:49+02:00
 tags:
   - running

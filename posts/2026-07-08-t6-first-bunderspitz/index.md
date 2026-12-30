@@ -1,5 +1,6 @@
 ---
 title: "T6 First - Bunderspitz"
+excerpt: "The nicest, scrambliest, easiest and most enjoyable T6 there is."
 date: 2026-07-08T12:00:00+02:00
 fun: Type 1
 country: Switzerland

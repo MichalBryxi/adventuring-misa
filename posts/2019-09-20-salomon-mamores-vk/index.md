@@ -1,5 +1,6 @@
 ---
 title: Salomon Mamores VK
+excerpt: "A vertical kilometre is a very niche type of sport for a very special kind of people."
 date: 2019-09-20T17:53:33+01:00
 tags:
   - running

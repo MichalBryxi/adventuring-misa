@@ -1,5 +1,6 @@
 ---
 title: "T6 Oberstocken - Judengasse - Stockhorn"
+excerpt: "Slippery when wet. Definitely a brown underwear day."
 date: 2026-06-29T12:00:00+02:00
 fun: Type 3
 country: Switzerland

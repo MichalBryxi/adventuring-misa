@@ -1,5 +1,6 @@
 ---
 title: Salomon Ring of Steall Skyrace
+excerpt: "An epic adventure in the Scottish Mamores."
 date: 2019-09-21T17:53:33+01:00
 tags:
   - running

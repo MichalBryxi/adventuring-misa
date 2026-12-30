@@ -1,5 +1,6 @@
 ---
 title: Ben Chonzie
+excerpt: "For Hogmanay 2020 we tried to summit Ben Chonzie from the Loch Turret reservoir."
 date: 2021-05-30T21:59:26+01:00
 tags:
   - hiking

@@ -1,5 +1,6 @@
 ---
 title: "T6 Türmlihore"
+excerpt: "One of the projects I had to bail off from two years ago."
 published: false
 date: 2026-08-26T12:00:00+02:00
 country: Switzerland

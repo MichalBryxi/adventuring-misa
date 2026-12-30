@@ -1,5 +1,6 @@
 ---
 title: Scott Kinabalu Ultra Rc review
+excerpt: "Sadly I have to report that this was the pair of shoes with the shortest lifespan I ever owned."
 date: 2024-05-30T08:27:13+02:00
 tags:
   - running

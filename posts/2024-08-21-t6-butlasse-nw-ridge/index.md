@@ -1,5 +1,6 @@
 ---
 title: "T6 Bütlasse NW ridge"
+excerpt: "So far the nicest scramble around here."
 date: 2024-08-21T12:00:00+02:00
 fun: Type 1
 country: Switzerland

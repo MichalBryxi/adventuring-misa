@@ -1,5 +1,6 @@
 ---
 title: Petzl Bindi battery life
+excerpt: "Good friend of mine recently replaced her Petzl Bindi headtorch, because the battery gave up and was not able to provide required time of illumination."
 date: 2023-05-11T14:07:49+02:00
 tags:
   - review

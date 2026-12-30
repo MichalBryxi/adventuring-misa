@@ -1,5 +1,6 @@
 ---
 title: Jabra Elite Active 65t
+excerpt: "Video review of wireless sports headphones from Jabra, after about two months of daily and very intense use."
 date: 2020-04-12T17:42:50+01:00
 tags:
   - review

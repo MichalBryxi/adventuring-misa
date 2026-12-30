@@ -1,5 +1,6 @@
 ---
 title: What I take on a T6
+excerpt: "I've had a few epics and some genuinely bad days out there, and these rules came from them. Mountains aren't a playground, and nobody's mum is coming to pick you up when it gets too scary."
 published: false
 date: 2026-11-17T12:00:00+01:00
 tags:

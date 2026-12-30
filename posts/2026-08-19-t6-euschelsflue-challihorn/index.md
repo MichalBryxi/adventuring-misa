@@ -1,5 +1,6 @@
 ---
 title: "T6 Euschelsflue - Chällihorn"
+excerpt: "Super solid rock. Three Jesuses."
 published: false
 date: 2026-08-19T12:00:00+02:00
 country: Switzerland

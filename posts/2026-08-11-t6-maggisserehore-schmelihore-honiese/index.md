@@ -1,5 +1,6 @@
 ---
 title: "T6 Mäggisserehore - Schmelihore - Honiese"
+excerpt: "Super cute, super nice scramble. And two nopes."
 published: false
 date: 2026-08-11T12:00:00+02:00
 country: Switzerland

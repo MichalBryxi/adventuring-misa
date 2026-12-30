@@ -1,5 +1,6 @@
 ---
 title: "'Windy' colour scale of wind for Paragliding"
+excerpt: "Windy is a great application for weather forecast."
 date: 2024-01-01T18:10:16+01:00
 tags:
   - tip

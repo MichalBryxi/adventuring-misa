@@ -1,5 +1,6 @@
 ---
 title: "T6 Widdergalm - Kaiseregg - Schafberg - Rotenchasten"
+excerpt: "Do you know the Stockhorn? This is the same, minus the tourists."
 published: false
 date: 2026-08-12T12:00:00+02:00
 country: Switzerland
