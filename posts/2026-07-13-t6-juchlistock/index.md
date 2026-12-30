@@ -3,6 +3,7 @@ title: "T6 Juchlistock"
 excerpt: "Going up: five stars, mucho fun, super cute. Going down: flip me, never again."
 published: false
 date: 2026-07-13T12:00:00+02:00
+fun: Type 1
 country: Switzerland
 region: Bern
 grade: "T6"
