@@ -1,6 +1,6 @@
 ---
 title: Magic Pass places as GPX
-excerpt: "Swiss love their passes that unlock a cheap access to places in nature. And I love having a good overview by having said places displayed in a mapping app of my choice."
+excerpt: "The Swiss love passes that unlock cheap access to nature. I love seeing those places in the mapping app of my choice."
 date: 2023-05-10T21:32:43+02:00
 tags:
   - tip

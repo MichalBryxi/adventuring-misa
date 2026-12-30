@@ -1,6 +1,6 @@
 ---
 title: Ben Chonzie
-excerpt: "For Hogmanay 2020 we tried to summit Ben Chonzie from the Loch Turret reservoir."
+excerpt: "Hogmanay 2020: knee-deep snow and horrible winds sent us back 2 km below the summit of Ben Chonzie."
 date: 2021-05-30T21:59:26+01:00
 tags:
   - hiking
@@ -8,7 +8,7 @@ tags:
 country: Scotland
 rating: 2
 ---
-Unfortunately, we underestimated what seemed like a mild winter and had to bail off 2km from the summit because of knee-deep snow and horrible winds.
+We had underestimated what seemed like a mild winter.
 
 ## Second attempt
 

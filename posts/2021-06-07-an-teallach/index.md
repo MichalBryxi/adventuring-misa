@@ -1,6 +1,6 @@
 ---
 title: An Teallach
-excerpt: "In Scotland there are a lot of positive stories about An Teallach. Beautiful views, bold scrambles, Michellin-like stone towers. And I'm happy to report that we've got all of that."
+excerpt: "Known for beautiful views, bold scrambles and Michelin-like stone towers. We got all of that."
 date: 2021-06-07T07:49:12+01:00
 tags:
   - hiking

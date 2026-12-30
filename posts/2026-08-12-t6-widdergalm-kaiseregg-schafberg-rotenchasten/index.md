@@ -1,6 +1,6 @@
 ---
 title: "T6 Widdergalm - Kaiseregg - Schafberg - Rotenchasten"
-excerpt: "Do you know the Stockhorn? This is the same, minus the tourists."
+excerpt: "Do you know the Stockhorn? This is the same, minus the tourists. So beautiful. So remote."
 published: false
 date: 2026-08-12T12:00:00+02:00
 country: Switzerland
@@ -36,6 +36,6 @@ references:
 ---
 ## The story
 
-So beautiful. So remote. The SAC says the T6 takes 7:30. Welp, if you really want to push the gas, then yeah, I can see that, but realistically: nope, no chance.
+The SAC says the T6 takes 7:30. Welp, if you really want to push the gas, then yeah, I can see that, but realistically: nope, no chance.
 
 <!-- TODO: the story, and who came along -->

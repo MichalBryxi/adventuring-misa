@@ -1,6 +1,6 @@
 ---
 title: "T6 Tierlaufhorn"
-excerpt: "My nemesis from 2024."
+excerpt: "My nemesis from 2024: a storm turned me back 60 m below the summit. Two years later I was back."
 date: 2026-07-22T12:00:00+02:00
 country: Switzerland
 region: Bern

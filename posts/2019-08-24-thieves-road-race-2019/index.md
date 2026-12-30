@@ -1,6 +1,6 @@
 ---
 title: Thieves Road Race 2019
-excerpt: "Report from my first proper ultra."
+excerpt: "My first proper ultra: a brand new 40 miler, postponed by two weeks for a stormy forecast to a date I could finally join."
 date: 2019-08-24T09:23:03+01:00
 tags:
   - running
@@ -22,7 +22,7 @@ starters: 41
 category-position: 4
 category-starters: 9
 ---
-This brand new *40 miler* was originally planned for a date I could not join, but due to unusual stormy weather forecast, it got postponed by two weeks. Which was exactly what I needed to put my name on the list. [Described](https://runyabam.com/race-information/thievesroad/) as:
+[Described](https://runyabam.com/race-information/thievesroad/) as:
 
 > Suitable for all, no ultra-marathon completion needed.
 

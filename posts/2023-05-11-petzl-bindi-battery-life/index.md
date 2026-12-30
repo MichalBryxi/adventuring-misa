@@ -1,6 +1,6 @@
 ---
 title: Petzl Bindi battery life
-excerpt: "Good friend of mine recently replaced her Petzl Bindi headtorch, because the battery gave up and was not able to provide required time of illumination."
+excerpt: "A friend's Petzl Bindi battery stopped lasting long enough. So I put mine through an empirical test."
 date: 2023-05-11T14:07:49+02:00
 tags:
   - review
@@ -8,8 +8,6 @@ tags:
 references:
   "Petzl Bindi": "https://www.petzl.com/INT/en/Sport/Headlamps/BINDI"
 ---
-So I decided to let mine undergo an empirical test.
-
 ## Manufacturer specification
 - Brightness: 200 lumens (ANSI/PLATO FL 1)
 - Weight: 35 g

@@ -1,6 +1,6 @@
 ---
 title: "T6 Oberstocken - Judengasse - Stockhorn"
-excerpt: "Slippery when wet. Definitely a brown underwear day."
+excerpt: "Up the Judengasse to the Stockhorn: hard to find, steep grass and loose rock, and slippery when wet."
 date: 2026-06-29T12:00:00+02:00
 fun: Type 3
 country: Switzerland
@@ -24,7 +24,7 @@ references:
 ---
 ## The story
 
-Up from Oberstocken through the **Judengasse** to the **Stockhorn**. The route is **hard to find**, mostly steep grass and loose rock, and slippery when wet. Definitely **type 3 fun**.
+Definitely **type 3 fun**, a brown underwear day.
 
 And the not-so-fun part: apparently quite a lot of people get **helicoptered out** of the Judengasse. Some call for help because they're stuck, some after a **fatal mistake**.
 

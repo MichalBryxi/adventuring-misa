@@ -1,6 +1,6 @@
 ---
 title: "T6 Euschelsflue - Chällihorn"
-excerpt: "Super solid rock. Three Jesuses."
+excerpt: "Super solid rock and three Jesuses on the way. The descent was medium annoying."
 published: false
 date: 2026-08-19T12:00:00+02:00
 country: Switzerland
@@ -22,7 +22,5 @@ references:
   "Strava": "https://www.strava.com/activities/19808198450"
 ---
 ## The story
-
-**Super solid rock**, and three Jesuses on the way. The descent was medium annoying.
 
 <!-- TODO: the story, and who came along -->

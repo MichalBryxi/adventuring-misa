@@ -1,6 +1,6 @@
 ---
 title: Loch Ness 360° as a three day hike
-excerpt: "Loch Ness 360° refers to a loop that joins Great Glen Way and The South Loch Ness Trail into one epic loop around the famous Lake Ness."
+excerpt: "The Great Glen Way and the South Loch Ness Trail, joined into one epic loop around Loch Ness."
 date: 2021-05-15T22:00:00+01:00
 tags:
   - hiking

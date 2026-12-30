@@ -1,6 +1,6 @@
 ---
 title: "T6- Leissigrat"
-excerpt: "An evening run up a grassy ridge, down in the sunset."
+excerpt: "An evening run up the Leissigrat to the Morgenberghorn, to be on the summit just before the sunset."
 date: 2026-06-24T12:00:00+02:00
 country: Switzerland
 region: Bern
@@ -31,7 +31,7 @@ references:
 ---
 ## The story
 
-A Wednesday in late June, the longest days of the year. Instead of an evening at home, we started from **Saxeten** at six in the evening: up the **Leissigrat** to the **Morgenberghorn** and down to **Leissigen**, ~14 km and ~1200 m up. The plan: be on the summit just before the sunset.
+A Wednesday in late June, the longest days of the year. Instead of an evening at home, we started from **Saxeten** at six in the evening: up the **Leissigrat** to the **Morgenberghorn** and down to **Leissigen**, ~14 km and ~1200 m up.
 
 ### Up from Saxeten
 

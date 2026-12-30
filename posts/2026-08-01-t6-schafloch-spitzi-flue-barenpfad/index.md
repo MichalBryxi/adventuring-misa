@@ -1,6 +1,6 @@
 ---
 title: "T6- Schafloch - Spitzi Flue - Bärenpfad"
-excerpt: "Through a cave, over the top and down the Bärenpfad."
+excerpt: "Up through the Schafloch cave above Lake Thun, over the Spitzi Flue and down the Bärenpfad."
 published: false
 date: 2026-08-01T12:00:00+02:00
 country: Switzerland

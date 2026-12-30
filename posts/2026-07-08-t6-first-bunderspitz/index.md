@@ -1,6 +1,6 @@
 ---
 title: "T6 First - Bunderspitz"
-excerpt: "The nicest, scrambliest, easiest and most enjoyable T6 there is."
+excerpt: "The nicest, scrambliest, easiest and most enjoyable T6 there is. Anyone who has never done a T6 should start here."
 date: 2026-07-08T12:00:00+02:00
 fun: Type 1
 country: Switzerland
@@ -28,7 +28,7 @@ references:
 ---
 ## The story
 
-If someone who has never done a T6 asked me where to start, I'd send them here. **Pure beauty and joy**, and about as **safe** as a T6 gets.
+**Pure beauty and joy**, and about as **safe** as a T6 gets.
 
 ### Up to the First
 

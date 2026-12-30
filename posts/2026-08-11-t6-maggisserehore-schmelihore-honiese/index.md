@@ -1,6 +1,6 @@
 ---
 title: "T6 Mäggisserehore - Schmelihore - Honiese"
-excerpt: "Super cute, super nice scramble. And two nopes."
+excerpt: "Super cute, super nice scramble. And two nopes, with too much loose rock for the consequences."
 published: false
 date: 2026-08-11T12:00:00+02:00
 country: Switzerland
@@ -30,8 +30,6 @@ references:
   "Strava": "https://www.strava.com/activities/19695705546"
 ---
 ## The story
-
-Super cute, and a super nice scramble. And **two nopes**: both likely doable, but a bit too much **loose rock** for the consequences. So I went around. Seemed like the thing to do.
 
 The descent was the same BS as from the Juchlistock for the first couple of kilometres. After that, quite nicely runnable. Once I got back to civilisation I could either wait 45 minutes for a bus or run another 4 km to more civilisation, so...
 

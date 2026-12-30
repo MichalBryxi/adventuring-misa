@@ -1,6 +1,6 @@
 ---
 title: Suunto 9 FusedTrack
-excerpt: "A brief comparison of the measurement precision of the different battery saving modes provided by in Suunto 9."
+excerpt: "A brief comparison of the measurement precision of the different battery saving modes of the Suunto 9."
 date: 2019-09-07T17:53:33+01:00
 tags:
   - review

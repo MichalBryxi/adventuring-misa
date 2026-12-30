@@ -1,6 +1,6 @@
 ---
 title: Salomon Ring of Steall Skyrace
-excerpt: "An epic adventure in the Scottish Mamores."
+excerpt: "Spelga Skyline was my toughest race for a long time. In the Scottish Mamores, Spelga met its equal."
 date: 2019-09-21T17:53:33+01:00
 tags:
   - running
@@ -12,6 +12,7 @@ distance: 28.5
 ascent: 2468
 duration: "6:34:24"
 references:
+  "Spelga Skyline": "http://barfni.co.uk/events/spelga-skyline/"
   "Photo album": "https://photos.app.goo.gl/iVfrrmbQbRcHgpAQA"
   "Strava": "https://www.strava.com/activities/2728138351/overview"
   "Relive": "https://www.relive.cc/view/vxOQAAYmX2O"
@@ -23,9 +24,6 @@ starters: 690
 category-position: 178
 category-starters: 331
 ---
-For a long time [Spelga Skyline](http://barfni.co.uk/events/spelga-skyline/) was the top running competition when it came to toughness and physical challenge for me. 
-But I think I can finally say that _Spelga met it's equal_.
-
 ## Basic information
 
 The plan was simple:

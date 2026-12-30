@@ -1,6 +1,6 @@
 ---
 title: "T6 Bütlasse NW ridge"
-excerpt: "So far the nicest scramble around here."
+excerpt: "So far the nicest scramble around here: the NW ridge from Sefinenfurgge, in and out of the clouds."
 date: 2024-08-21T12:00:00+02:00
 fun: Type 1
 country: Switzerland

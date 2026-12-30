@@ -1,6 +1,6 @@
 ---
 title: "'Windy' colour scale of wind for Paragliding"
-excerpt: "Windy is a great application for weather forecast."
+excerpt: "Windy is a great weather forecast app, but its default colour scale for wind is borderline useless for paragliding."
 date: 2024-01-01T18:10:16+01:00
 tags:
   - tip
@@ -8,9 +8,7 @@ tags:
 references:
   "Windy": "https://play.google.com/store/apps/details?id=com.windyty.android&hl=de&gl=US"
 ---
-Sadly the default heatmap colour coding for wind strength is borderline useless for *paragliding*, because the scale has too low of a resolution for non-lethal wind speeds.
-
-So you end up with blue, little bit of green and everything else is not acceptable.
+The scale has too low a resolution for non-lethal wind speeds, so you end up with blue, a little bit of green, and everything else is not acceptable.
 
 Luckily you can adjust the colour scale according to your likings.
 

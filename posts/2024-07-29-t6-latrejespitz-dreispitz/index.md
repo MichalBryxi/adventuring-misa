@@ -1,6 +1,6 @@
 ---
 title: "T6 Latrejespitz - Dreispitz"
-excerpt: "A cute little one: a massive ascent for a 200 m traverse."
+excerpt: "A cute little one: 1700 m of ascent from Kiental, all on the legs, for a 200 m traverse of grey limestone towers."
 date: 2024-07-29T12:00:00+02:00
 fun: Type 1
 country: Switzerland
@@ -43,8 +43,6 @@ references:
   "Strava": "https://www.strava.com/activities/12009908882"
 ---
 ## The story
-
-I started straight from the village of Kiental. No cable car this time, so all 1700 m of ascent is on the legs.
 
 The first part is a long, gentle walk up the valley on alp roads and paths, with the view opening up behind me with every bend. Then the path runs out and it's **steep grass** all the way up to the ridge.
 

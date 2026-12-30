@@ -1,6 +1,6 @@
 ---
 title: "T6 Türmlihore"
-excerpt: "One of the projects I had to bail off from two years ago."
+excerpt: "A project I bailed off two years ago: a choss route that takes maximal concentration and great conditions."
 published: false
 date: 2026-08-26T12:00:00+02:00
 country: Switzerland

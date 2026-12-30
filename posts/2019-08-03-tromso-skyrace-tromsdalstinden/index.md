@@ -1,6 +1,6 @@
 ---
 title: Tromsø skyrace - Tromsdalstinden
-excerpt: "Amazing views & heavy legs."
+excerpt: "Everyone talks about Norway's landscapes, some whisper about its skyraces. Amazing views, heavy legs."
 date: 2019-08-03T09:23:03+01:00
 tags:
   - running
@@ -23,8 +23,6 @@ starters: 422
 category-position: 219
 category-starters: 300
 ---
-Everyone is talking about the beautiful landscapes around Norway and some are whole-heartedly whispering about the (sky)races there. So I thought it would be a good idea to try it on my own. And it was.
-
 Getting to and from Tromsø is definitelly the most financially challenging part of this trip. The flight tickets from UK were pretty much the same price as I would pay for my South-East Asia trips. Accomodation on the other hand was fine. [4 bed dormitory](https://www.airbnb.co.uk/rooms/28179792?source_impression_id=p3_1567329218_ccTxdR9QU8jo4UEI) in a very high standard BnB for [18.5£ per night](https://www.airbnb.co.uk/rooms/28179792?source_impression_id=p3_1567412733_6qIv8Azn9y5D5Bcr) is something I was pleasantly surprised with. The bonus of staying at shared accomodation is making friends on the way. There was a mother with two young(er) daughters, an uni student, extremely tall Polish guy and an awesome Scottish guy living in Oslo. Except the mother - all runners. There was also a mid-age Norwegian guy - constantly out partying or drunk.
 
 ## Before the race
