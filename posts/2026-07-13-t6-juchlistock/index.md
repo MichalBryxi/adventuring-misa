@@ -42,13 +42,9 @@ The **crux** is right under the top and is just a couple of ~**grade 2** climbin
 
 From the top we had to traverse South West on some incredibly massive boulders that look like they started collapsing, but then someone froze them in time. It's a spectacle view and a really fun scramble.
 
-
-<!-- TODO: what was so bad about the way down -->
-
-The last part goes past a waterfall and a lake down to the **Grimsel Hospiz**, and from there back along the reservoir to the dam.
-
-<!-- TODO: the bike ride "Down" to Guttannen afterwards (Strava), if it belongs in the story -->
+At some point the route turns South towards **Grimselsee** and the descent on the most slippery, wet, ugly and overgrown terrain starts. Nothing on that is dangerous, but it's just not fun. I would actually recommend to go back the same way towards **Räterichsbodensee**.
 
 ## Learnings
 
-<!-- TODO: - [+] **What went well** / - [-] **What didn't**, the reason on the next line -->
+ - [+] Super good rock and nice scrambling 
+ - [-] Go back the same way, do not descend south towards Grimselsee
