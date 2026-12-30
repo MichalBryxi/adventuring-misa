@@ -34,19 +34,21 @@ references:
 ---
 ## The story
 
-We bivvied at the dam of the **Räterichsbodensee**. Cold and windy night rewarded us with super cute sunrise views towards the majiestic **Grimsel Pass** and the turquoise reservoir under our sleeping balcony. 
+We bivvied at the dam of the **Räterichsbodensee**. The cold and windy night rewarded us with a super cute sunrise: views towards the majestic **Grimsel Pass**, and the turquoise reservoir right under our sleeping balcony.
 
-The hike starts through the valley with cotton grass and pink flowers between the granite slabs and is super cute & picturesque. Massive, solid blocks of granite make the scramble safe. No crumbly nonsense. No surprising rocks being pulled out of the rockface. In most places the route is wide enough to turn it into "chose your own adventure" so we intentionally scrambled some lonely boulders just for the fun of it.
+The hike starts up a valley full of cotton grass, with pink flowers between the granite slabs: super cute and picturesque. Higher up, massive, solid blocks of granite make the scramble safe. No crumbly nonsense, no rocks coming out of the rock face when you pull on them. In most places the ridge is wide enough to make it a "choose your own adventure", so we went out of our way to scramble some lonely boulders just for the fun of it.
 
-The **crux** is right under the top and is just a couple of ~**grade 2** climbing moves. Likely also possible to skip if one doesn't let an ego to turn it into a challenge.
+The **crux** is right under the summit: a couple of climbing moves of about **grade 2**. It's probably possible to go around them too, for anyone who doesn't let their ego turn them into a challenge.
 
-From the top we had to traverse South West on some incredibly massive boulders that look like they started collapsing, but then someone froze them in time. It's a spectacle view and a really fun scramble.
+From the summit the route traverses south-west over incredibly massive boulders that look as if they had started collapsing and then someone froze them in time. A spectacular view and a really fun scramble.
 
-At some point the route turns South towards **Grimselsee** and the descent on the most slippery, wet, ugly and overgrown terrain starts. Nothing on that is dangerous, but it's just not fun. The waterfalls at the end next to the lake are cute though. And snacks at **Grimsel Hospiz** are handy.
+At some point the route turns south towards the **Grimselsee**, and the descent starts: the most slippery, wet, ugly and overgrown terrain. None of it is dangerous, it's just not fun. The waterfalls by the lake at the end are cute, though, and the snacks at the **Grimsel Hospiz** come in handy.
 
-But I would actually recommend instead to do the traverse on the ridge (that's fun) and then turn around and go back the same way towards North to **Räterichsbodensee**.
+Instead, I'd recommend doing the traverse along the ridge (the fun part), then turning around and going back north the same way, to the **Räterichsbodensee**.
 
 ## Learnings
 
- - [+] Super good rock and nice scrambling 
- - [-] Go back the same way, do not descend south towards Grimselsee
+- [+] **Super good rock and nice scrambling**
+  Massive, solid granite the whole way up and along the ridge, with room to pick your own line.
+- [-] **The descent south to the Grimselsee**
+  Slippery, wet and overgrown, and no fun. Next time I'd go back north along the ridge the same way.
