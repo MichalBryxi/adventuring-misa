@@ -38,7 +38,7 @@ We bivvied at the dam of the **Räterichsbodensee**. The cold and windy night re
 
 The hike starts up a valley full of cotton grass, with pink flowers between the granite slabs: super cute and picturesque. Higher up, massive, solid blocks of granite make the scramble safe. No crumbly nonsense, no rocks coming out of the rock face when you pull on them. In most places the ridge is wide enough to make it a "choose your own adventure", so we went out of our way to scramble some lonely boulders just for the fun of it.
 
-The **crux** is right under the summit: a couple of climbing moves of about **grade 2**. It's probably possible to go around them too, for anyone who doesn't let their ego turn them into a challenge.
+The **crux** is right under the summit: a couple of climbing moves of about **grade 2**. It's probably possible to go around them too, for anyone who doesn't let their ego turn those moves into a challenge.
 
 From the summit the route traverses south-west over incredibly massive boulders that look as if they had started collapsing and then someone froze them in time. A spectacular view and a really fun scramble.
 
