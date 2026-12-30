@@ -22,9 +22,6 @@ starters: 41
 category-position: 4
 category-starters: 9
 ---
-
-Report from my first proper ultra.
-
 This brand new *40 miler* was originally planned for a date I could not join, but due to unusual stormy weather forecast, it got postponed by two weeks. Which was exactly what I needed to put my name on the list. [Described](https://runyabam.com/race-information/thievesroad/) as:
 
 > Suitable for all, no ultra-marathon completion needed.

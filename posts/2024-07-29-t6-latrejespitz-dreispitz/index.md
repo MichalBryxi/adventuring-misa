@@ -42,9 +42,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/dreispitz-523/mountain-hiking/"
   "Strava": "https://www.strava.com/activities/12009908882"
 ---
-
-*A cute little one: a massive ascent for a 200 m traverse.*
-
 ## The story
 
 I started straight from the village of Kiental. No cable car this time, so all 1700 m of ascent is on the legs.

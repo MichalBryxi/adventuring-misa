@@ -1,15 +1,12 @@
 ---
 title: Moy Rock
-excerpt: "Most popular sport climbing area around Inverness. Very short access. Well climbed, but some of the routes in the shadows are covered in moss."
+excerpt: "Most popular **sport climbing** area around _Inverness_. Very short access. Well climbed, but some of the routes in the shadows are covered in moss."
 date: 2021-06-26T08:02:42+01:00
 tags:
   - climbing
 country: Scotland
 rating: 5
 ---
-
-Most popular **sport climbing** area around _Inverness_. Very short access. Well climbed, but some of the routes in the shadows are covered in moss. 
-
 > South facing conglomerate crag that has come of age with plenty of great sport routes. Now more open due to recent felling and is a sun trap throughout the year. -UKC-
 
 This is definitely the best area to go for sports when in Inverness. It takes only about 25 minutes to drive from the city and gives everyone ample options. Difficulties vary from **4c** up to **7b+**. The crag is south facing with overhanging bits so typical Scottish weather is not that much of a problem. Every day the weather is slightly promising you can find some climbers enjoying this unique place. The views even from the belaying spot are very much worth it.

@@ -8,12 +8,6 @@ country: Switzerland
 region: Bern
 rating: 5
 ---
-
-If you Google the "ridge hike in Switzerland",
-you're going to find,
-in the top 10,
-maybe even top 3
-Brienzergrat also known as Hardergrat ridge.
 Internet content starts with amazing drone videos,
 through people being scared for their life and bailing off,
 to people claiming that it's overrated.

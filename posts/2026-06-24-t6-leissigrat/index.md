@@ -29,9 +29,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/morgenberghorn-1214/mountain-hiking/leissiggrat-6482/"
   "Strava": "https://www.strava.com/activities/19054127721"
 ---
-
-*An evening run up a grassy ridge, down in the sunset.*
-
 ## The story
 
 A Wednesday in late June, the longest days of the year. Instead of an evening at home, we started from **Saxeten** at six in the evening: up the **Leissigrat** to the **Morgenberghorn** and down to **Leissigen**, ~14 km and ~1200 m up. The plan: be on the summit just before the sunset.

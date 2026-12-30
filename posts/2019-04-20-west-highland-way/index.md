@@ -81,9 +81,6 @@ references:
   "Strava, day 6": "https://www.strava.com/activities/2318075822"
   "Strava, day 7": "https://www.strava.com/activities/2320750008"
 ---
-
-*165 km from the outskirts of Glasgow to the foot of Ben Nevis, with a tent on our backs.*
-
 The [West Highland Way](https://www.westhighlandway.org/) is Scotland's oldest long distance trail: from Milngavie, just north of Glasgow, along the whole length of Loch Lomond, over Rannoch Moor and through Glen Coe to Fort William. Over Easter 2019 my very good friend Marti and I walked it in seven days, carrying everything we needed and sleeping mostly in the tent.
 
 We were lucky with the weather. The first days were the famous Easter heatwave: sun, blue sky and Loch Lomond like a mirror. Only from Rannoch Moor on did Scotland remember what it's supposed to look like.

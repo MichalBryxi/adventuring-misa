@@ -7,9 +7,6 @@ tags:
 country: Scotland
 rating: 3
 ---
-
-I never climbed a trad multi-pitch before. And one has to start somewhere, right? So why not at the most annoying multi-pitch trad climb ever?
-
 The drive to the parking spot is just _20-something_ minutes from _Inverness_. The approach then goes for a bit on a nice path that winds around _Loch Duntelchaig_, just to turn into a horrid path-less fight through dense forest and swampy meadows. It does not take long, but I can't imagine anyone enjoying that.
 
 After that, you arrive at the crag and have to identify the correct route. Which is not fun as there are no major, or easy to recognise features.

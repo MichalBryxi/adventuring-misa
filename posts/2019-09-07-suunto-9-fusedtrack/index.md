@@ -1,15 +1,12 @@
 ---
 title: Suunto 9 FusedTrack
-excerpt: "A brief comparison of the measurement precision of the different battery saving modes provided by in Suunto 9."
+excerpt: "A brief comparison of the measurement precision of the different battery saving modes provided by in **Suunto 9**."
 date: 2019-09-07T17:53:33+01:00
 tags:
   - review
   - gear
   - running
 ---
-
-A brief comparison of the measurement precision of the different battery saving modes provided by in **Suunto 9**.
-
 There is an excellent [description of battery modes on the Suunto website](https://www.suunto.com/en-gb/Support/faq-articles/suunto-9/how-do-i-get-the-most-out-of-the-battery-modes/)
 
 The *tl;dr* is: You can significantly increase battery life by restricting some features and accuracy. My main point in this post is the advertised [FusedTrack](https://www.suunto.com/en-gb/Support/Product-support/suunto_9/suunto_9/features/fusedtrack/) technology that is described as follows:

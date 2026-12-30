@@ -26,9 +26,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/first-kandersteg-629/mountain-hiking/ueberschreitung-zum-bunderspitz-allmegrat-6251/"
   "Strava": "https://www.strava.com/activities/19229872709"
 ---
-
-*The nicest, scrambliest, easiest and most enjoyable T6 there is.*
-
 ## The story
 
 If someone who has never done a T6 asked me where to start, I'd send them here. **Pure beauty and joy**, and about as **safe** as a T6 gets.

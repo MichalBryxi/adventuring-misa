@@ -29,9 +29,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buendihore-honiese-258/mountain-hiking/ueberschreitung-maeggisserehore-schmelihore-honiese-1246/"
   "Strava": "https://www.strava.com/activities/19695705546"
 ---
-
-*Super cute, super nice scramble. And two nopes.*
-
 ## The story
 
 Super cute, and a super nice scramble. And **two nopes**: both likely doable, but a bit too much **loose rock** for the consequences. So I went around. Seemed like the thing to do.

@@ -15,9 +15,6 @@ references:
   "Strava": "https://www.strava.com/activities/5340874466"
   "Walkhighlands": "https://www.walkhighlands.co.uk/fortwilliam/sgurr-mor.shtml"
 ---
-
-Every Scottish hike that starts too easy will inevitably surprise you. An attempt to summit Sgùrr Mòr is one of those.
-
 The quick and mostly flat start of the hike goes through a forest and sticks to dirt paths. But once we crossed the first bridge the real fun started. The grade of the hike on walkhighlands is **4 boots** with **bog factor 4** and I don't think it's overstated. Our day was unusually sunny, but after we crossed the river we could forget that we ever had dry shoes. We headed South, roughly followed the river and then hopelessly tried to find something that might look like a path. Eventually, we gave up and went directly to _Loch Gorm_.
 
 From there on we could again identify the intended path that heads up the hill. It is nice, dry & rocky and leads to the top of **An Coileachan**.

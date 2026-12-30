@@ -21,9 +21,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/euschelsflue-581/mountain-hiking/ueberschreitung-euschelsflue-chaellihorn-1983/"
   "Strava": "https://www.strava.com/activities/19808198450"
 ---
-
-*Super solid rock. Three Jesuses.*
-
 ## The story
 
 **Super solid rock**, and three Jesuses on the way. The descent was medium annoying.

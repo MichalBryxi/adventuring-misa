@@ -1,17 +1,11 @@
 ---
 title: Magic Pass places as GPX
-excerpt: "Swiss love their passes that unlock a cheap access to places in nature. And I love having a good overview by having said places displayed in a mapping app of my choice."
+excerpt: "Swiss love their passes that unlock a cheap access to places in nature. And I love having a good overview by having said places displayed in a [mapping app of my](https://www.locusmap.app) choice."
 date: 2023-05-10T21:32:43+02:00
 tags:
   - tip
 country: Switzerland
 ---
-
-Swiss love their passes
-that unlock a cheap access to places in nature.
-And I love having a good overview
-by having said places displayed in a [mapping app of my][1] choice.
-
 For this year I decided to buy [Magic Pass][2],
 which unlocks tons of travel destinations.
 Sadly there is no **good** map
@@ -35,7 +29,6 @@ feel free to contact me on:
 - [Telegram / Signal / WhatsApp](tel:+41779554796)
 - [Email](mailto:michal.bryxi@gmail.com)
 
-[1]: https://www.locusmap.app
 [2]: https://www.magicpass.ch
 [3]: https://github.com/MichalBryxi/MagicPass2GPX
 [4]: https://geocode.maps.co

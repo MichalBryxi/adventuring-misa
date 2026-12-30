@@ -15,9 +15,6 @@ references:
   "Strava": "https://www.strava.com/activities/5430832371"
   "Walkhighlands": "https://www.walkhighlands.co.uk/ullapool/anteallach.shtml"
 ---
-
-In Scotland there are a lot of positive stories about An Teallach. Beautiful views, bold scrambles, Michellin-like stone towers. And I'm happy to report that we've got all of that.
-
 > This fabled mountain is perhaps the most impressive in Britain and gives a day of drama and views that will live in the memory forever. The full traverse is a magnificent scramble, whilst the two Munros can be reached by an easier there-and-back route. -walkhighlands.co.uk-
 
 As we arrived at the parking spot, it could not go unnoticed that the mountain started right here and there. No long approach necessary. So in the first **5.3km** we gained **893m** of altitude, which equals to a gradient of **16.8%**. 

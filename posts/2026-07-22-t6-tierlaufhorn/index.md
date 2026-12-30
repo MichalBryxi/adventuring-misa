@@ -27,9 +27,6 @@ references:
   "Strava, 2 September 2024": "https://www.strava.com/activities/12305592235"
   "Strava, 22 July 2026": "https://www.strava.com/activities/19417562782"
 ---
-
-*My nemesis from 2024.*
-
 ## The story
 
 ### The first attempt

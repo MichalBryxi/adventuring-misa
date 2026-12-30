@@ -32,16 +32,15 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/juchlistock-976/mountain-hiking/ueberschreitung-suedostgrat-suedwestgrat-1265/"
   "Strava": "https://www.strava.com/activities/19294568334"
 ---
-
-*Going up: five stars, mucho fun, super cute. Going down: flip me, never again.*
-
 ## The story
 
-We bivvied at the dam of the **Räterichsbodensee**. Cold and windy night rewarded us with super cute sunrise views towards the majiestic **Grimsel Pass** and the turquoise reservoir under our sleeping balcony. The hike starts through the valley with cotton grass and pink flowers between the granite slabs and is super cute & picturesque. Massive, solid blocks of granite make the scramble safe. No crumbly nonsense. No surprising rocks being pulled out of the rockface. In most places the route is wide enough to turn it into "chose your own adventure" so we intentionally scrambled some lonely boulders for no good reason.
+We bivvied at the dam of the **Räterichsbodensee**. Cold and windy night rewarded us with super cute sunrise views towards the majiestic **Grimsel Pass** and the turquoise reservoir under our sleeping balcony. 
 
-The crux is right under the top and is just couple of ~grade 3 climbing moves. Likely also possible to skip if one goes around or doesn't let an ego to turn it into a challenge.
+The hike starts through the valley with cotton grass and pink flowers between the granite slabs and is super cute & picturesque. Massive, solid blocks of granite make the scramble safe. No crumbly nonsense. No surprising rocks being pulled out of the rockface. In most places the route is wide enough to turn it into "chose your own adventure" so we intentionally scrambled some lonely boulders just for the fun of it.
 
-From the top one has to traverse on those incredibly massive boulders that look like they started collapsing, but then someone froze them in time. It's a spectacle view.
+The **crux** is right under the top and is just a couple of ~**grade 2** climbing moves. Likely also possible to skip if one doesn't let an ego to turn it into a challenge.
+
+From the top we had to traverse South West on some incredibly massive boulders that look like they started collapsing, but then someone froze them in time. It's a spectacle view and a really fun scramble.
 
 
 <!-- TODO: what was so bad about the way down -->

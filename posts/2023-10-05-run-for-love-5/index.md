@@ -15,8 +15,7 @@ type: "Trail"
 rating: 5
 price: "CHF 1074"
 ---
-
-First times are always special. First kiss, first tattoo, first multi-stage race. They don't have to be good or bad, they are just special. And exactly that was my first multi-stage event called [Run For Love](https://triberunforlove.com/).
+And exactly that was my first multi-stage event called [Run For Love](https://triberunforlove.com/).
 
 ## Why
 According to the official website:

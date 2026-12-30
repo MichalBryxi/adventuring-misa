@@ -23,9 +23,6 @@ starters: 690
 category-position: 178
 category-starters: 331
 ---
-
-An epic adventure in the Scottish Mamores.
-
 For a long time [Spelga Skyline](http://barfni.co.uk/events/spelga-skyline/) was the top running competition when it came to toughness and physical challenge for me. 
 But I think I can finally say that _Spelga met it's equal_.
 

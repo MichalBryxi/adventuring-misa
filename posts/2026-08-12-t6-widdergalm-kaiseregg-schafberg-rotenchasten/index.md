@@ -34,9 +34,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/schafberg-be-1672/mountain-hiking/walop-runde-widdergalm-kaiseregg-schafberg-rotenchasten-1781/"
   "Strava": "https://www.strava.com/activities/19713928899"
 ---
-
-*Do you know the Stockhorn? This is the same, minus the tourists.*
-
 ## The story
 
 So beautiful. So remote. The SAC says the T6 takes 7:30. Welp, if you really want to push the gas, then yeah, I can see that, but realistically: nope, no chance.

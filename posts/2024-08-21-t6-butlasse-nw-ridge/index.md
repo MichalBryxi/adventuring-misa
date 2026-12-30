@@ -41,9 +41,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/buetlasse-buetlassa-264/mountain-hiking/von-der-griesalp-ueber-den-nw-grat-2842/"
   "Strava": "https://www.strava.com/activities/12206106428"
 ---
-
-*So far the nicest scramble around here.*
-
 ## The story
 
 From Griesalp it's a long walk up the valley along the stream, past the alps and a few cows, to **Sefinenfurgge**. The pass has a bench, which was the last comfortable seat of the day.

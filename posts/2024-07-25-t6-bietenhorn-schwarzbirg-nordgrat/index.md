@@ -48,9 +48,6 @@ references:
   "Strava, 15 July": "https://www.strava.com/activities/11893160545"
   "Strava, 25 July": "https://www.strava.com/activities/11977378745"
 ---
-
-*A T6 that barely feels like one.*
-
 ## The story
 
 ### The first attempt

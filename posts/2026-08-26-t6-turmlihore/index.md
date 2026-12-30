@@ -22,9 +22,6 @@ references:
   "Strava, 8 September 2024": "https://www.strava.com/activities/12357493943"
   "Strava, 26 August 2026": "https://www.strava.com/activities/19910646601"
 ---
-
-*One of the projects I had to bail off from two years ago.*
-
 ## The story
 
 ### The first attempt

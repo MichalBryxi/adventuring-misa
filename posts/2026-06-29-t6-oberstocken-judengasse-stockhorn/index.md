@@ -22,9 +22,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/stockhorn-be-1887/mountain-hiking/von-nordosten-durch-die-judengasse-4416/"
   "Strava": "https://www.strava.com/activities/19110640943"
 ---
-
-*Slippery when wet. Definitely a brown underwear day.*
-
 ## The story
 
 Up from Oberstocken through the **Judengasse** to the **Stockhorn**. The route is **hard to find**, mostly steep grass and loose rock, and slippery when wet. Definitely **type 3 fun**.

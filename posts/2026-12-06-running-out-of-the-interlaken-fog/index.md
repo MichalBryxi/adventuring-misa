@@ -1,6 +1,6 @@
 ---
 title: "Running out of the Interlaken fog"
-excerpt: "In the winter months a low blanket of cloud often hangs over Interlaken. No sunshine gets down to the valley, and everything turns dark, cold and a bit depressing."
+excerpt: "In the winter months a low blanket of cloud often hangs over Interlaken. No sunshine gets down to the valley, and everything turns dark, cold and a bit depressing. Spending the whole day down in the grey mist is not the best option."
 date: 2026-12-06T12:58:00+01:00
 tags:
   - running
@@ -22,9 +22,6 @@ duration: "3:25:04"
 references:
   "Strava": "https://www.strava.com/activities/21251602843"
 ---
-
-*In the winter months a low blanket of cloud often hangs over Interlaken. No sunshine gets down to the valley, and everything turns dark, cold and a bit depressing. Spending the whole day down in the grey mist is not the best option.*
-
 Whether going up makes sense is easy to spot. Look up at the panorama restaurant on Harder Kulm above Interlaken: if the clouds hide the restaurant, chances are that the restaurant itself is above them. To check instead of guessing, look at the [Harder Kulm webcam](https://jungfrau.roundshot.com/interlaken-harderkulm).
 
 The trail starts **right in Interlaken** and climbs through the forest onto the Hardergrat. Usually somewhere on the way up it breaks out of the fog into **clear blue sky**. Below, the whole of Lake Brienz hides under a **sea of fog**, with the Eiger, Mönch and Jungfrau standing above it in the sun.

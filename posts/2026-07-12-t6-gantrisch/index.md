@@ -31,9 +31,6 @@ references:
   "Klettersteig Gantrisch (SAC)": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/gantrisch-746/via-ferrata/gantrisch-via-ferrata-294/"
   "Strava": "https://www.strava.com/activities/19280582475"
 ---
-
-*Why sit on a bus for another hour when you can spend 40 extra minutes going uphill instead?*
-
 ## The story
 
 I needed a quick T6. The SAC route starts at the Gurnigel Wasserscheide, and getting there by public transport from my region takes forever. So I improvised and started from Weissenburg instead: 40 extra minutes uphill rather than another hour on buses, and honestly the nicer way up.

@@ -20,9 +20,6 @@ duration: "6:06:13"
 references:
   "Strava": "https://www.strava.com/activities/19556741089"
 ---
-
-*Through a cave, over the top and down the Bärenpfad.*
-
 ## The story
 
 <!-- TODO: the story, and who came along -->

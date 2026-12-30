@@ -23,9 +23,6 @@ starters: 199
 category-position: 48
 category-starters: 68
 ---
-
-A vertical kilometre is a very niche type of sport for a very special kind of people.
-
 When I was "shopping" for competitions at the beginning of 2019 season, 
 I entered the [Salomon Ring of Steall Skyrace](http://www.skylinescotland.com/ring-of-steall-skyrace/) 
 and I noticed that the day before there will be also a VK. 

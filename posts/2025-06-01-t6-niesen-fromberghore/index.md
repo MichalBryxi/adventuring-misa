@@ -24,9 +24,6 @@ references:
   "SAC route": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/fromberghore-682/berg-und-alpinwandern/1-etappe-niesengrat-vom-niesen-zum-maeggisserehore-4523/"
   "Strava": "https://www.strava.com/activities/14662429207"
 ---
-
-*Sun, exposure, an elevated heart rate and gorgeous views. I did not feel so happy in months.*
-
 ## The story
 
 On 1 June 2025 a couple of friends **took me along** on the Niesengrat, the long ridge that runs south from the Niesen. ~22 km, ~2100 m up, and ample beautiful scrambles.
