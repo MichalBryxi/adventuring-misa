@@ -21,6 +21,7 @@ points:
 distance: 3.6
 ascent: 910
 duration: "0:59:23"
+winner: "0:34:46"
 references:
   "Strava": "https://www.strava.com/activities/1669971449"
 ---

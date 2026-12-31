@@ -19,14 +19,15 @@ distance: 51.0
 ascent: 4159
 duration: "10:22:50"
 references:
+  "Results": "https://my.raceresult.com/406244/results"
   "Strava": "https://www.strava.com/activities/19865912250"
 winner: "9:40:00"
 position: 3
 starters: 17
 category-position: 2
 category-starters: 16
-category-finishers: 16
-finishers: 7
+category-finishers: 10
+finishers: 11
 ---
 
 Tuff stuff; Was going really strong up until Lobhornhütte; Up to Morgenberghorn totally blew up; TRA Königsdisziplin

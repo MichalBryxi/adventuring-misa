@@ -19,6 +19,7 @@ ascent: 1879
 duration: "5:14:56"
 references:
   "Official website": "https://trail-maniacs.ch/trail-run-aeschiried/"
+  "Results": "https://trail-rookies.web.app/display?raceId=5yEQLt3wOmvdhff7Rgsq"
   "Strava": "https://www.strava.com/activities/9685360519"
 winner: "3:16:48"
 position: 31
