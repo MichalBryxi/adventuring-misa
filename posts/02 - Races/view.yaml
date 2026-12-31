@@ -77,7 +77,7 @@ lists:
     title: Stats
     # The graphs want all the room there is
     width: full
-    as: graph
+    as: bar-graph
     # A bar a year, the oldest first
     group: year
     sort: year
@@ -87,6 +87,28 @@ lists:
       - count
       - distance
       - ascent
+
+  # Every race a dot: how steep across, how fast up, as big as it was long,
+  # a colour a year; each opening its race
+  pace-vs-gradient:
+    title: Pace vs gradient
+    width: full
+    as: scatter-graph
+    # A tab a year, newest first, and the Filter, as Year by year
+    tabs: -year
+    filter:
+      - tags
+      - rating
+      - distance
+      - ascent
+      - gradient
+      - duration
+    x: gradient
+    # The other way round: the fastest at the top, so top right is steep
+    # and still fast
+    y: -pace
+    size: distance
+    colour: year
 
   # Every race on a map: a pin at its start, the first of its points:,
   # each opening its race
