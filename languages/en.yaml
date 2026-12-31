@@ -3,6 +3,19 @@
 # A tag that doesn't read right as its words ("trail-running" shows as
 # "Trail Running" by itself) gets its name under tags:.
 
-# The region of a post's facts is a Swiss canton
-data:
+# The region of a post's facts is a Swiss canton, its location a city
+facts:
   region: Canton
+  location: City
+  where: Where
+  days: Days
+  daily-distance: Average daily distance
+
+# How this blog's own fields read (format: in site/facts.yaml)
+formats:
+  where: "{a} - {b} - {c}"
+  km-per-day: "{a, number, ::precision-integer} km/day"
+
+tags:
+  hike-and-fly: Hike & Fly
+  skyrace: Sky race

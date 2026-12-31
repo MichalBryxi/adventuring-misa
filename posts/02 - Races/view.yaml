@@ -1,0 +1,110 @@
+# How the races look: every setting written out, the defaults too, so
+# nothing comes from elsewhere. A race's fields are flat in its front
+# matter; what each one is, its unit and words, is in site/facts.yaml
+# (cowtent's and this blog's own).
+
+# A race's page
+post:
+  # Its files on the map, in the gallery and as the cover (site/files.yaml)
+  map: map-files
+  gallery: gallery-files
+  cover: cover-files
+
+  # The facts before the story, in this order, each when the race has it
+  # (site/facts.yaml)
+  facts:
+    - date
+    - where
+    - country
+    - region
+    - location
+    - days
+    - rating
+    - distance
+    - ascent
+    - gradient
+    - daily-distance
+    - duration
+    - winner
+    - pace
+    - top
+    - category-top
+    - dnf-rate
+    - price
+    - references
+
+# The lists of races, each a link under Races in the menu: the first at
+# /races, the others at /races/<name>
+lists:
+  # Every race, a tab a year like the sheets of a spreadsheet, its name
+  # opening its post
+  year-by-year:
+    # Its name in the menu and its page's title
+    title: Year by year
+    # The table wants all the room there is
+    width: full
+    as: table
+    # The newest race first (- the other way)
+    sort: -date
+    # A tab a year, the newest first, after All, every race, the one it
+    # opens on
+    tabs: -year
+
+    # The table's columns, in order
+    columns:
+      - title
+      - date
+      - rating
+      - distance
+      - ascent
+      - gradient
+      - duration
+      - top
+
+    # The Filter over it, a row each: their values, or ranges of a number
+    # like < 20 km. Every list's Filter has the tags
+    filter:
+      - tags
+      - rating
+      - distance
+      - ascent
+      - gradient
+      - duration
+
+  # The races year by year: a bar chart a column, a bar a year, its total
+  stats:
+    # Its name in the menu and its page's title
+    title: Stats
+    # The graphs want all the room there is
+    width: full
+    as: graph
+    # A bar a year, the oldest first
+    group: year
+    sort: year
+
+    # A chart each
+    graphs:
+      - count
+      - distance
+      - ascent
+
+  # Every race on a map: a pin at its start, the first of its points:,
+  # each opening its race
+  map:
+    title: Map
+    width: full
+    as: map
+    # A tab a year, newest first, and the Filter, as Year by year
+    tabs: -year
+    filter:
+      - tags
+      - rating
+      - distance
+      - ascent
+      - gradient
+      - duration
+    pins:
+      - points[0]
+    # Its pins in the table's colours of a field with scale: (distance,
+    # ascent, gradient, duration...): green the shortest, red the longest
+    colour: distance
