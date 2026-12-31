@@ -39,8 +39,6 @@ lists:
   # Every race, a tab a year like the sheets of a spreadsheet, its name
   # opening its post
   year-by-year:
-    # Its name in the menu and its page's title
-    title: Year by year
     # The table wants all the room there is
     width: full
     as: table
@@ -73,8 +71,6 @@ lists:
 
   # The races year by year: a bar chart a column, a bar a year, its total
   stats:
-    # Its name in the menu and its page's title
-    title: Stats
     # The graphs want all the room there is
     width: full
     as: bar-graph
@@ -91,7 +87,6 @@ lists:
   # Every race a dot: how steep across, how fast up, as big as it was long,
   # a colour a year; each opening its race
   pace-vs-gradient:
-    title: Pace vs gradient
     width: full
     as: scatter-graph
     # A tab a year, newest first, and the Filter, as Year by year
@@ -113,7 +108,6 @@ lists:
   # Every race on a map: a pin at its start, the first of its points:,
   # each opening its race
   map:
-    title: Map
     width: full
     as: map
     # A tab a year, newest first, and the Filter, as Year by year
